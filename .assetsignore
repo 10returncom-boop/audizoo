@@ -1,0 +1,9 @@
+functions
+shop/functions
+shop/_pay-inline.js
+_backup
+_存檔
+.git
+.wrangler
+sitemap.xml.bak-*
+*.bak-*

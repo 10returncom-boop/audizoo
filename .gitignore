@@ -1,0 +1,9 @@
+# 備份與本機暫存（不進版控、也不部署）
+_backup/
+_存檔/
+.wrangler/
+node_modules/
+*.bak-*
+sitemap.xml.bak-*
+.DS_Store
+Thumbs.db

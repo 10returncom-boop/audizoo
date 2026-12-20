@@ -1,495 +1,524 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant" class="az-shell">
 <head>
-    <meta property="og:type" content="website"/>
-    <meta property="og:url" content="https://audizoo.com/MusicGames20/"/>
-    <meta property="og:locale" content="zh_TW"/>
-    <meta property="og:site_name" content="Audizoo"/>
-    <meta property="og:image" content="https://audizoo.com/assets/og.png"/>
-    <meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
-    <link rel="icon" type="image/x-icon" href="../favicon.svg"/>
-    <meta name="theme-color" content="#1a1a2e"/>
-  <meta name="description" content="20 款音樂遊戲合集">
-<link rel="canonical" href="index.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音樂遊戲場｜六款現在就能玩的音樂遊戲｜audizoo 音樂動物園</title>
+<meta name="description" content="六款不用下載、不用先懂樂理的音樂小遊戲：音高比大小、節奏穩定度、音程猜謎、音色聽辨、記憶旋律、樂理快問。戴上耳機，直接在瀏覽器裡玩。">
+<meta name="keywords" content="音樂遊戲,音感訓練,音程,音色聽辨,節奏練習,樂理測驗,audizoo">
 <meta name="robots" content="index,follow">
-<meta property="og:title" content="20 款音樂遊戲合集">
-<meta property="og:description" content="20 款音樂遊戲合集">
+<link rel="canonical" href="https://audizoo.com/MusicGames20/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="audizoo 音樂動物園">
+<meta property="og:url" content="https://audizoo.com/MusicGames20/">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+TC:wght@500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="../assets/audizoo-ui.css?v=20261220j">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://audizoo.com/MusicGames20/#page","url":"https://audizoo.com/MusicGames20/","name":"音樂遊戲場｜六款現在就能玩的音樂遊戲","description":"六款用耳朵玩的音樂小遊戲，直接在瀏覽器裡開，不需要下載或註冊。","isPartOf":{"@id":"https://audizoo.com/#website"},"inLanguage":"zh-Hant"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://audizoo.com/"},{"@type":"ListItem","position":2,"name":"音樂遊戲場","item":"https://audizoo.com/MusicGames20/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"玩這些遊戲需要先懂樂理嗎？","acceptedAnswer":{"@type":"Answer","text":"不需要。六款遊戲都是先聽、再判斷，規則一句話就懂；樂理會在玩的過程裡自然被記住。"}},{"@type":"Question","name":"需要耳機嗎？","acceptedAnswer":{"@type":"Answer","text":"建議戴耳機。音高、音程與音色辨識靠的是細微差異，耳機比筆電喇叭更容易聽出來。"}}]}]}</script>
+<style>
+/* 僅本頁：遊戲大廳與遊戲面板（殼層樣式來自 /assets/audizoo-ui.css） */
+.gz-hero{padding:56px 0 8px}
+.gz-hero h1{font-family:var(--serif);font-size:clamp(34px,5.4vw,62px);line-height:1.12;letter-spacing:-.02em;margin:14px 0 18px}
+.gz-hero h1 em{font-style:normal;background:linear-gradient(transparent 64%,var(--sun) 64%,var(--sun) 92%,transparent 92%);padding:0 3px;margin:0 -3px}
+.gz-hero p{max-width:56ch;color:var(--ink-2);font-size:17px;line-height:1.95}
+.gz-tip{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 16px;border:1px solid var(--line-2);border-radius:999px;background:var(--surface);font-size:14px;color:var(--ink-2)}
+.gz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:34px 0 10px}
+.gz-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 24px 22px;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s,border-color .18s}
+.gz-card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -26px rgba(60,40,20,.55);border-color:var(--line-2)}
+.gz-card .gz-no{font-family:var(--serif);font-size:13px;letter-spacing:.16em;color:var(--accent);font-weight:700}
+.gz-card h2{font-family:var(--serif);font-size:24px;margin:10px 0 8px;letter-spacing:-.01em}
+.gz-card p{font-size:14.5px;line-height:1.85;color:var(--mute);flex:1}
+.gz-card .gz-tag{display:inline-block;margin-top:14px;font-size:12.5px;color:var(--ink-2);background:var(--paper-2);border-radius:999px;padding:4px 11px;align-self:flex-start}
+.gz-card button{margin-top:16px;width:100%}
+.gz-faq{margin:56px 0 0}
+.gz-faq h2{font-family:var(--serif);font-size:clamp(24px,3vw,34px);margin-bottom:18px}
+.gz-faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+.gz-faq summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.gz-faq p{margin-top:10px;color:var(--ink-2);line-height:1.9;font-size:15px}
+.gz-arena{position:fixed;inset:0;z-index:200;display:none;background:rgba(25,23,19,.55);backdrop-filter:blur(4px);padding:20px;overflow:auto}
+.gz-arena.on{display:flex;align-items:flex-start;justify-content:center}
+.gz-box{width:min(720px,100%);margin:auto;background:var(--paper);border-radius:24px;padding:26px 26px 24px;box-shadow:0 30px 70px -30px rgba(0,0,0,.5)}
+.gz-box-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.gz-box-top h3{font-family:var(--serif);font-size:22px}
+.gz-close{width:38px;height:38px;border-radius:12px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);display:grid;place-items:center;font-size:18px;cursor:pointer}
+.gz-close:hover{color:var(--accent);border-color:var(--accent)}
+.gz-score{display:flex;gap:18px;font-size:13.5px;color:var(--mute);margin:6px 0 18px}
+.gz-score b{color:var(--accent);font-size:16px}
+.gz-stage{min-height:190px;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.gz-msg{font-size:16.5px;line-height:1.7;color:var(--ink);min-height:28px;margin-bottom:14px}
+.gz-msg.ok{color:#1F6B4F}
+.gz-msg.bad{color:#C2410C}
+.gz-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gz-opts button{padding:15px 12px;border-radius:14px;border:1px solid var(--line-2);background:var(--surface);font-size:16px;font-weight:700;color:var(--ink);cursor:pointer;transition:.15s}
+.gz-opts button:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.gz-opts button:disabled{opacity:.45;cursor:default;transform:none}
+.gz-big{padding:20px;border-radius:18px;border:0;background:var(--accent);color:#fff;font-size:19px;font-weight:900;letter-spacing:.03em;cursor:pointer}
+.gz-big:disabled{opacity:.5;cursor:default}
+.gz-big:active{transform:scale(.985)}
+.gz-pads{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gz-pads button{aspect-ratio:1/1;border-radius:18px;border:0;font-size:15px;font-weight:900;color:#2A1B0C;cursor:pointer;transition:.12s}
+.gz-pads button.lit{transform:scale(.94);filter:brightness(1.12)}
+.gz-foot{margin-top:18px;font-size:13px;color:var(--mute);line-height:1.7}
+@media(max-width:980px){.gz-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.gz-grid{grid-template-columns:1fr}.gz-opts{grid-template-columns:1fr}.gz-box{padding:20px 18px}.gz-pads{gap:8px}}
+</style>
+<meta property="og:title" content="音樂遊戲場｜六款現在就能玩的音樂遊戲｜audizoo 音樂動物園">
+<meta property="og:description" content="六款不用下載、不用先懂樂理的音樂小遊戲：音高比大小、節奏穩定度、音程猜謎、音色聽辨、記憶旋律、樂理快問。戴上耳機，直接在瀏覽器裡玩。">
+<meta property="og:image" content="https://audizoo.com/assets/og/og-games.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="20 款音樂遊戲合集">
-<meta name="twitter:description" content="20 款音樂遊戲合集">
+<meta name="twitter:title" content="音樂遊戲場｜六款現在就能玩的音樂遊戲｜audizoo 音樂動物園">
+<meta name="twitter:description" content="六款不用下載、不用先懂樂理的音樂小遊戲：音高比大小、節奏穩定度、音程猜謎、音色聽辨、記憶旋律、樂理快問。戴上耳機，直接在瀏覽器裡玩。">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>20 款音樂遊戲合集</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#0a0a1a;color:#fff;font-family:'Segoe UI',sans-serif;min-height:100vh;padding:20px}
-.header{text-align:center;padding:30px 20px 40px}
-.header h1{font-size:clamp(28px,5vw,48px);font-weight:900;background:linear-gradient(90deg,#0ff,#f0f,#ff0,#0f0);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-size:300% 100%;animation:gradient 5s ease infinite}
-@keyframes gradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.header p{color:#888;margin-top:10px;font-size:16px}
-.header .count{display:inline-block;margin-top:15px;padding:6px 20px;background:rgba(0,255,255,.1);border:1px solid #0ff;border-radius:20px;color:#0ff;font-size:14px;font-weight:bold}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;max-width:1200px;margin:0 auto}
-.card{position:relative;background:linear-gradient(135deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:24px 20px;text-decoration:none;color:#fff;transition:all .3s cubic-bezier(.4,0,.2,1);overflow:hidden;cursor:pointer}
-.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent,#0ff);opacity:.7}
-.card:hover{transform:translateY(-6px);border-color:var(--accent,#0ff);box-shadow:0 20px 40px rgba(0,0,0,.4),0 0 30px var(--glow,rgba(0,255,255,.2))}
-.card .num{font-size:13px;color:#666;font-weight:bold;letter-spacing:2px}
-.card .icon{font-size:36px;margin:12px 0;display:block;filter:drop-shadow(0 0 8px var(--glow,rgba(0,255,255,.5)))}
-.card h3{font-size:18px;font-weight:bold;margin-bottom:8px;color:var(--accent,#0ff)}
-.card p{font-size:13px;color:#999;line-height:1.5}
-.card .tag{display:inline-block;margin-top:12px;padding:3px 10px;background:rgba(255,255,255,.08);border-radius:10px;font-size:11px;color:#aaa}
-.footer{text-align:center;padding:40px 20px 20px;color:#555;font-size:13px}
-.footer a{color:#0ff;text-decoration:none}
-img{max-width:100%;height:auto}
-</style>
-<!-- ANTI-COPY-PROTECT -->
-<style>
-/* ===== 防選取、防拖拽 ===== */
-html, body {
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-  -webkit-touch-callout: none;
-}
-img { -webkit-user-drag: none; user-drag: none; pointer-events: none; }
-a { -webkit-user-drag: none; user-drag: none; }
-/* 允許表單輸入框可選取 */
-input, textarea, [contenteditable="true"] {
-  -webkit-user-select: text;
-  -moz-user-select: text;
-  -ms-user-select: text;
-  user-select: text;
-}
-/* 防列印 */
-@media print {
-  body { display: none !important; }
-  html::after {
-    content: "本頁面禁止列印";
-    display: block;
-    text-align: center;
-    padding: 40px;
-    font-size: 20px;
-  }
-}
-</style>
-<script>
-(function(){
-  'use strict';
-  
-  /* ===== 禁用右鍵選單 ===== */
-  return false;
-  });
-  
-  /* ===== 禁用複製、剪下、貼上 ===== */
-  ['copy','cut','paste'].forEach(function(evt){
-    document.addEventListener(evt, function(e){
-      e.preventDefault();
-      return false;
-    });
-  });
-  
-  /* ===== 禁用選取 ===== */
-  document.addEventListener('selectstart', function(e){
-    if(e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA' && !e.target.isContentEditable){
-      e.preventDefault();
-      return false;
-    }
-  });
-  
-  /* ===== 禁用拖拽 ===== */
-  document.addEventListener('dragstart', function(e){
-    e.preventDefault();
-    return false;
-  });
-  
-  /* ===== 禁用鍵盤快捷鍵 ===== */
-  document.addEventListener('keydown', function(e){
-    var key = e.key || e.keyCode;
-    var ctrl = e.ctrlKey || e.metaKey;
-    var shift = e.shiftKey;
-    
-    // F12 開發者工具
-    if(key === 'F12' || e.keyCode === 123){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+U 查看原始碼
-    if(ctrl && (key === 'u' || key === 'U' || e.keyCode === 85)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+S 另存新檔
-    if(ctrl && (key === 's' || key === 'S' || e.keyCode === 83)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+C 複製
-    if(ctrl && (key === 'c' || key === 'C' || e.keyCode === 67)){
-      if(e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA' && !e.target.isContentEditable){
-        e.preventDefault();
-        return false;
-      }
-    }
-    
-    // Ctrl+X 剪下
-    if(ctrl && (key === 'x' || key === 'X' || e.keyCode === 88)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+P 列印
-    if(ctrl && (key === 'p' || key === 'P' || e.keyCode === 80)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+Shift+I / J / C 開發者工具
-    if(ctrl && shift && (key === 'I' || key === 'i' || key === 'J' || key === 'j' || key === 'C' || key === 'c' || e.keyCode === 73 || e.keyCode === 74 || e.keyCode === 67)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+Shift+K (Firefox 主控台)
-    if(ctrl && shift && (key === 'K' || key === 'k' || e.keyCode === 75)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Ctrl+Shift+S (另存)
-    if(ctrl && shift && (key === 'S' || key === 's' || e.keyCode === 83)){
-      e.preventDefault();
-      return false;
-    }
-    
-    // Alt+F4 關閉視窗(無法完全阻止，但可攔截功能鍵)
-    // Ctrl+W 關閉分頁(無法完全阻止)
-    
-  });
-  
-  /* ===== 禁用圖片另存 ===== */
-  return false;
-    }
-  });
-  
-  /* ===== 偵測開發者工具開啟(簡易版) ===== */
-  var devtoolsOpen = false;
-  var threshold = 160;
-  setInterval(function(){
-    var widthThreshold = window.outerWidth - window.innerWidth > threshold;
-    var heightThreshold = window.outerHeight - window.innerHeight > threshold;
-    if(widthThreshold || heightThreshold){
-      if(!devtoolsOpen){
-        devtoolsOpen = true;
-        // 可選擇：顯示提示或重新導向
-        // alert('請勿使用開發者工具');
-      }
-    } else {
-      devtoolsOpen = false;
-    }
-  }, 1000);
-  
-})();
-</script>
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<style>
-
-
-</style>
-
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "Organization",
- "name": "20 款音樂遊戲合集",
- "url": "index.html"
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "BreadcrumbList",
- "itemListElement": [
-  {
-   "@type": "ListItem",
-   "position": 1,
-   "name": "首頁",
-   "item": "index.html"
-  },
-  {
-   "@type": "ListItem",
-   "position": 2,
-   "name": "20 款音樂遊戲合集",
-   "item": "index.html"
-  }
- ]
-}
-</script>
-<style>
-/* audizoo hero title as button + readable text */
-.header h1{display:inline-block;background:#B6DCF6;color:#111!important;-webkit-text-fill-color:#111!important;-webkit-background-clip:initial!important;background-clip:initial!important;background-image:none!important;font-family:inherit;padding:.5em 1.1em;border-radius:999px;border:1.5px solid rgba(0,0,0,.12);box-shadow:0 6px 18px rgba(0,0,0,.2)}
-.header p{color:#1a1a2e;background:rgba(255,255,255,.85);display:inline-block;padding:.5em 1.2em;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.14)}
-.header .count{background:rgba(255,255,255,.9);color:#111;border-color:rgba(0,0,0,.1)}
-</style>
-<style>
-@media(max-width:760px){.header,.hero{background-image:none!important}}
-</style>
+<meta name="twitter:image" content="https://audizoo.com/assets/og/og-games.png">
+<link rel="icon" type="image/svg+xml" href="../favicon-games.svg">
 </head>
-<body>
-<!-- audizoo 返回導覽 + 網站地圖（右下角） -->
-<div id="audizoo-backnav" style="position:fixed;left:24px;bottom:24px;z-index:99999;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;font-family:'Noto Sans SC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;">
-<a href="javascript:history.back();" title="回上頁" style="display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;background:#000;color:#fff;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.2);">← 回上頁</a>
-<a href="../index.html" title="返回audizoo" style="display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;background:#000;color:#fff;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.2);">返回audizoo</a>
-<a href="../audizoo_sites.html" title="網站地圖（全部音樂站）" style="display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;background:#000;color:#fff;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.2);">☰ sitemap</a>
-</div>
+<body data-base="../">
+<div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn theme-toggle" id="themeToggle" aria-label="切換日夜主題"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="sunIcon" d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg></button><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
+<div class="overlay" id="overlay"></div>
+<aside class="side" id="side" aria-label="側邊選單"><div class="side-head"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><button class="iconbtn" id="sideClose" aria-label="關閉選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav class="side-nav" aria-label="側邊選單"></nav><div class="side-foot">audizoo · 音樂動物園<br>用玩、用看、用找，重新愛上音樂</div></aside>
 
+<div class="wrap"><div class="crumb" aria-label="麵包屑"><a href="../">首頁</a><span class="sep">›</span><span class="now">音樂遊戲場</span></div></div>
 
+<main class="wrap">
+<header class="gz-hero">
+  <span class="az-kicker">FLAGSHIP 04 · 音樂遊戲場</span>
+  <h1>用耳朵玩的<br><em>六款音樂遊戲</em></h1>
+  <p>不用下載、不用註冊、不用先懂樂理。每一款都只有一句規則：聽兩個音哪個高、跟著拍子按、猜這是幾度、聽出是哪種樂器、記住那段旋律、回答一道樂理題。玩三輪，耳朵就會慢慢長出判斷力。</p>
+  <span class="gz-tip">♪ 建議戴耳機，音高與音色的差別在筆電喇叭上很容易聽漏</span>
+</header>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="header" style="background-image:url('assets/hero.webp');background-size:cover;background-position:center;background-repeat:no-repeat;">
-  <h1>🎵 20 款音樂遊戲合集</h1>
-  <p>全部使用 Web Audio API 合成音效，無需外部音訊檔案</p>
-  <div class="count">20 GAMES · PURE HTML/CSS/JS</div>
-</div>
-<div class="grid">
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/01-%E8%9D%AD%C2%80%E6%86%9F%EE%90%B1%E4%B9%8B%E6%92%A3%AB.html">
-    <div class="num">GAME 01</div>
-    <span class="icon">🎹</span>
-    <h3>節奏大師</h3>
-    <p>四軌下落音符，在判定線按下對應按鍵，D F J K 操作</p>
-    <span class="tag">節奏 · 反應</span>
-  </a>
-  <a class="card" style="--accent:#fff;--glow:rgba(255,255,255,.3)" href="https://audizoo.com/MusicGames20/02-%E9%EF%94%B4%E7%EE%92%9D%E6%86%9B%8A.html">
-    <div class="num">GAME 02</div>
-    <span class="icon">⬛</span>
-    <h3>鋼琴塊</h3>
-    <p>別踩白塊！點選下落的黑色鋼琴鍵，彈出優美音階</p>
-    <span class="tag">反應 · 鋼琴</span>
-  </a>
-  <a class="card" style="--accent:#f0f;--glow:rgba(255,0,255,.3)" href="https://audizoo.com/MusicGames20/03-%E9%EE%B7%8F%E7%92%85%EE%BF%9B%E6%AD%B2%E7%90%83.html">
-    <div class="num">GAME 03</div>
-    <span class="icon">🔮</span>
-    <h3>音樂跳球</h3>
-    <p>跟著節奏跳躍，避開紅色障礙，收集金色音符</p>
-    <span class="tag">跑酷 · 跳躍</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/04-DJ%E7%98%9B%E7%90%BF%EE%B7%8F%E6%86%AD%E6%89%B9%E8%91%A6.html">
-    <div class="num">GAME 04</div>
-    <span class="icon">🎧</span>
-    <h3>DJ混音大師</h3>
-    <p>雙轉盤刮碟，跟著BPM節奏在正確時機點選，拖動推桿混音</p>
-    <span class="tag">DJ · 節奏</span>
-  </a>
-  <a class="card" style="--accent:#ff0;--glow:rgba(255,255,0,.3)" href="https://audizoo.com/MusicGames20/05-%E9%EE%B7%8F%E8%9D%9A%E8%A1%8C%B6%EF%8E%87%B6%EF%8E%87%A8%82.html">
-    <div class="num">GAME 05</div>
-    <span class="icon">🎼</span>
-    <h3>音符消消樂</h3>
-    <p>交換相鄰音符，三連消除彈出和絃，30步內獲得高分</p>
-    <span class="tag">消除 · 益智</span>
-  </a>
-  <a class="card" style="--accent:#0f0;--glow:rgba(0,255,0,.3)" href="https://audizoo.com/MusicGames20/06-%E8%9D%AD%C2%80%E6%86%9F%EE%90%B4%B7%EE%95%AF%EF%86%81.html">
-    <div class="num">GAME 06</div>
-    <span class="icon">🏃</span>
-    <h3>節奏跑酷</h3>
-    <p>跟著低音節奏奔跑，跳躍躲避低障礙，滑鏟躲過高障礙</p>
-    <span class="tag">跑酷 · 反應</span>
-  </a>
-  <a class="card" style="--accent:#fa0;--glow:rgba(255,170,0,.3)" href="https://audizoo.com/MusicGames20/07-%E6%9B%8C%EE%9A%A9%BB%EE%B5%A4%E4%B9%8B%E6%92%A3%AB.html">
-    <div class="num">GAME 07</div>
-    <span class="icon">🥁</span>
-    <h3>鼓點大師</h3>
-    <p>踢鼓、小鼓、中鼓、鈸四種鼓，跟著節奏打出完美鼓點</p>
-    <span class="tag">打鼓 · 節奏</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/08-%E9%EE%B7%8F%E7%92%85%EE%BF%9B%A8%EE%A6%B7%EF%88%9D.html">
-    <div class="num">GAME 08</div>
-    <span class="icon">🧠</span>
-    <h3>音樂記憶</h3>
-    <p>Simon Says 音樂版，觀看四色音板發光順序並重複，越來越長</p>
-    <span class="tag">記憶 · 益智</span>
-  </a>
-  <a class="card" style="--accent:#ff0;--glow:rgba(255,255,0,.3)" href="https://audizoo.com/MusicGames20/09-%E5%90%EF%90%A2%BB%EE%A1%BF%EF%94%A9%E9%9B%84.html">
-    <div class="num">GAME 09</div>
-    <span class="icon">🎸</span>
-    <h3>吉他英雄</h3>
-    <p>五線譜吉他遊戲，按住琴格在掃弦線撥弦，A S D F G 操作</p>
-    <span class="tag">吉他 · 節奏</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/10-%E9%EE%B7%8F%E7%92%85%EE%BF%99%EE%A1%90%E6%86%9B%8A.html">
-    <div class="num">GAME 10</div>
-    <span class="icon">🧱</span>
-    <h3>音樂方塊</h3>
-    <p>俄羅斯方塊音樂版，每次消除行都會彈出越來越高亢的音階</p>
-    <span class="tag">方塊 · 益智</span>
-  </a>
-  <a class="card" style="--accent:#f44;--glow:rgba(255,68,68,.3)" href="https://audizoo.com/MusicGames20/11-%E8%9D%AD%C2%80%E6%86%9F%EE%90%B2%EF%94%AB%E6%93%8A.html">
-    <div class="num">GAME 11</div>
-    <span class="icon">🥊</span>
-    <h3>節奏拳擊</h3>
-    <p>跟著BPM出拳打沙袋，在節拍頂峰按照提示出左拳或右拳</p>
-    <span class="tag">拳擊 · 節奏</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/12-%E9%EE%B7%8F%E7%92%85%EE%BF%9B%E8%95%99%E6%91%B0%AE.html">
-    <div class="num">GAME 12</div>
-    <span class="icon">🌀</span>
-    <h3>音樂迷宮</h3>
-    <p>隨機生成迷宮，收集所有金色音符彈出音階，到達綠色終點過關</p>
-    <span class="tag">迷宮 · 探索</span>
-  </a>
-  <a class="card" style="--accent:#f0f;--glow:rgba(255,0,255,.3)" href="https://audizoo.com/MusicGames20/13-%E5%EF%99%93%E6%8B%EF%8E%AFK%E9%96%B0%EE%9F%9F%88%86.html">
-    <div class="num">GAME 13</div>
-    <span class="icon">🎤</span>
-    <h3>卡拉OK評分</h3>
-    <p>對著麥克風唱歌，即時音高偵測與目標音符比對，獲得S/A/B/C評價</p>
-    <span class="tag">唱歌 · 麥克風</span>
-  </a>
-  <a class="card" style="--accent:#f0f;--glow:rgba(255,0,255,.3)" href="https://audizoo.com/MusicGames20/14-%E9%EE%B7%8F%E7%92%85%EE%BF%9A%EE%9E%A5%E6%92%A3%83.html">
-    <div class="num">GAME 14</div>
-    <span class="icon">🎨</span>
-    <h3>音樂畫布</h3>
-    <p>在畫布上畫出旋律，橫軸時間縱軸音高，一邊畫一邊聽即時音效</p>
-    <span class="tag">創作 · 畫布</span>
-  </a>
-  <a class="card" style="--accent:#0f0;--glow:rgba(0,255,0,.3)" href="https://audizoo.com/MusicGames20/15-%E8%9D%AD%C2%80%E6%86%9F%EE%90%B5%EF%8A%A7%E6%93%B3%9A.html">
-    <div class="num">GAME 15</div>
-    <span class="icon">🎣</span>
-    <h3>節奏釣魚</h3>
-    <p>魚兒隨節奏遊動，進入綠色目標區時收線，六種魚發出不同音高</p>
-    <span class="tag">釣魚 · 節奏</span>
-  </a>
-  <a class="card" style="--accent:#ff0;--glow:rgba(255,255,0,.3)" href="https://audizoo.com/MusicGames20/16-%E9%EE%B7%8F%E7%92%85%EE%BF%98%BD%EF%8E%88%8F%EE%BA%9E%EE%8F%BC.html">
-    <div class="num">GAME 16</div>
-    <span class="icon">🎱</span>
-    <h3>音樂彈珠臺</h3>
-    <p>彈珠碰撞彩色彈簧發出不同音高，左右扳機把彈珠打回檯面</p>
-    <span class="tag">彈珠 · 物理</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/17-%E8%9D%AD%C2%80%E6%86%9F%EE%90%B2%89%EE%9A%A5%AD%97.html">
-    <div class="num">GAME 17</div>
-    <span class="icon">⌨️</span>
-    <h3>節奏打字</h3>
-    <p>字母從天而降，在判定線輸入對應字母，每個字母發出獨特音高</p>
-    <span class="tag">打字 · 反應</span>
-  </a>
-  <a class="card" style="--accent:#0f0;--glow:rgba(0,255,0,.3)" href="https://audizoo.com/MusicGames20/18-%E9%EE%B7%8F%E7%92%85%EE%BF%98%A1%EE%9D%86%EE%A6%83.html">
-    <div class="num">GAME 18</div>
-    <span class="icon">🏰</span>
-    <h3>音樂塔防</h3>
-    <p>四種樂器塔防禦，鼓塔/琴塔/號角塔/鈸塔，攻擊時發出獨特樂器聲</p>
-    <span class="tag">塔防 · 策略</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/19-%E8%9D%AD%C2%80%E6%86%9F%EE%90%B1%E4%BA%91%E8%9D%9B%E7%AE%8F%B0%EF%84%93%93%8A.html">
-    <div class="num">GAME 19</div>
-    <span class="icon">🚀</span>
-    <h3>節奏太空射擊</h3>
-    <p>太空射擊跟著節奏，在節拍點射擊威力加倍，躲避隕石消滅UFO</p>
-    <span class="tag">射擊 · 太空</span>
-  </a>
-  <a class="card" style="--accent:#0ff;--glow:rgba(0,255,255,.3)" href="https://audizoo.com/MusicGames20/20-%E9%EE%B7%8F%E7%92%85%EE%BF%98%90%EF%8E%87%88%EE%93%8E%EE%A8%96.html">
-    <div class="num">GAME 20</div>
-    <span class="icon">🎛️</span>
-    <h3>音樂合成器</h3>
-    <p>完整互動合成器，四種波形、13鍵琴鍵、16步編曲器，創作迴圈旋律</p>
-    <span class="tag">合成器 · 創作</span>
-  </a>
-</div>
-<div class="footer">
-  <p>20 款音樂遊戲 · 全部單檔案 HTML · 使用 Web Audio API 合成音效</p>
-  <p style="margin-top:8px">支援鍵盤與觸控操作 · 最高分自動儲存於瀏覽器</p>
-</div>
-
-<!-- ===== 互動體驗專區 ===== -->
-<section id="interactive-hub" style="max-width:1200px;margin:48px auto;padding:32px 24px;background:linear-gradient(135deg,rgba(99,102,241,0.08),rgba(139,92,246,0.08));border-radius:16px;border:1px solid rgba(99,102,241,0.15);">
-  <h2 style="font-size:24px;font-weight:800;margin-bottom:8px;color:var(--ink,#1a1a2e);">
-    <i class="fas fa-gamepad" style="color:#6366f1;"></i> 互動體驗專區
-    <span style="font-size:14px;font-weight:400;color:#888;">Interactive Experience Zone</span>
-  </h2>
-  <p style="color:#666;margin-bottom:20px;font-size:14px;">10種互動遊戲與體驗式閱讀，等你來探索！</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;">
-    <a href="interactive/01_quiz.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(99,102,241,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-question-circle" style="color:#6366f1;"></i> 知識小測驗
-    </a>
-    <a href="interactive/02_memory.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(236,72,153,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-clone" style="color:#ec4899;"></i> 翻牌記憶
-    </a>
-    <a href="interactive/03_timeline.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(245,158,11,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-stream" style="color:#f59e0b;"></i> 互動時間軸
-    </a>
-    <a href="interactive/04_story.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(16,185,129,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-scroll" style="color:#10b981;"></i> 滾動敘事
-    </a>
-    <a href="interactive/05_hotspots.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(14,165,233,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-map-marked-alt" style="color:#0ea5e9;"></i> 點擊探索
-    </a>
-    <a href="interactive/06_puzzle.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(239,68,68,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-puzzle-piece" style="color:#ef4444;"></i> 拼圖遊戲
-    </a>
-    <a href="interactive/07_dialogue.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(139,92,246,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-comments" style="color:#8b5cf6;"></i> 對話模擬
-    </a>
-    <a href="interactive/08_fortune.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(217,119,6,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-dice" style="color:#d97706;"></i> 隨機籤詩
-    </a>
-    <a href="interactive/09_flashcards.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(5,150,105,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-id-card" style="color:#059669;"></i> 知識卡片
-    </a>
-    <a href="interactive/10_quest.html" style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#fff;border-radius:10px;text-decoration:none;color:#333;font-size:13px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(220,38,38,0.2)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-      <i class="fas fa-trophy" style="color:#dc2626;"></i> 闖關解謎
-    </a>
-  </div>
-  <div style="margin-top:16px;text-align:center;">
-    <a href="interactive/index.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 28px;background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;border-radius:50px;text-decoration:none;font-size:14px;font-weight:700;box-shadow:0 4px 16px rgba(99,102,241,0.3);">
-      <i class="fas fa-th-large"></i> 進入互動專區入口
-    </a>
-  </div>
+<section class="gz-grid" id="games">
+  <article class="gz-card">
+    <span class="gz-no">GAME 01</span>
+    <h2>音高比大小</h2>
+    <p>播兩個音，判斷第二個比第一個高還是低。答對音距就縮小，答錯再放寬。</p>
+    <span class="gz-tag">音感 · 30 秒</span>
+    <button class="btn btn-primary" data-game="pitch">開始玩</button>
+  </article>
+  <article class="gz-card">
+    <span class="gz-no">GAME 02</span>
+    <h2>節奏穩定度</h2>
+    <p>節拍器先走八拍，你跟著按。系統量你每一拍差了幾毫秒，算出穩定度分數。</p>
+    <span class="gz-tag">節奏 · 40 秒</span>
+    <button class="btn btn-primary" data-game="tempo">開始玩</button>
+  </article>
+  <article class="gz-card">
+    <span class="gz-no">GAME 03</span>
+    <h2>音程猜謎</h2>
+    <p>兩個音先後響起，從大二度、小三度、完全四度、完全五度、大六度、八度裡選一個。</p>
+    <span class="gz-tag">聽辨 · 1 分鐘</span>
+    <button class="btn btn-primary" data-game="interval">開始玩</button>
+  </article>
+  <article class="gz-card">
+    <span class="gz-no">GAME 04</span>
+    <h2>音色聽辨</h2>
+    <p>同一個音高，換四種樂器演奏：長笛、小提琴、管風琴、電鋼琴。你聽得出差別嗎？</p>
+    <span class="gz-tag">音色 · 1 分鐘</span>
+    <button class="btn btn-primary" data-game="timbre">開始玩</button>
+  </article>
+  <article class="gz-card">
+    <span class="gz-no">GAME 05</span>
+    <h2>記憶旋律</h2>
+    <p>四個音格亮起一段旋律，你照順序按回去。每過一關多一個音，看能記到第幾關。</p>
+    <span class="gz-tag">記憶 · 進階</span>
+    <button class="btn btn-primary" data-game="memory">開始玩</button>
+  </article>
+  <article class="gz-card">
+    <span class="gz-no">GAME 06</span>
+    <h2>樂理快問</h2>
+    <p>八道選擇題：音符時值、拍號、術語、樂器家族。答完立刻看解說，不懂也能順便記住。</p>
+    <span class="gz-tag">樂理 · 2 分鐘</span>
+    <button class="btn btn-primary" data-game="theory">開始玩</button>
+  </article>
 </section>
 
+<section class="gz-faq">
+  <h2>玩之前，你可能想問</h2>
+  <details open><summary>玩這些遊戲需要先懂樂理嗎？</summary><p>不需要。六款遊戲都是先聽、再判斷，規則一句話就懂；樂理會在玩的過程裡自然被記住，而不是先背再玩。</p></details>
+  <details><summary>一定要戴耳機嗎？</summary><p>強烈建議。音高、音程與音色靠的是細微差異，筆電喇叭常常把低頻與泛音吃掉，戴耳機最容易聽出來。</p></details>
+  <details><summary>手機可以玩嗎？</summary><p>可以，畫面會自動變成單欄。iPhone 請先把側邊靜音鍵切到鈴聲，否則聽不到聲音。</p></details>
+  <details><summary>玩完之後可以去哪？</summary><p>想繼續用耳朵冒險，可以走到<a href="../ComposerId/">用音訊找音樂家</a>練聲紋辨識；想懂背後的原理，<a href="../MusicMath/">音樂就是數學</a>把音符畫成幾何；想知道誰寫出這些聲音，<a href="../EccentricMusicians/">音樂家都很怪</a>有兩百則真實怪癖。</p></details>
+</section>
+</main>
 
+<div class="gz-arena" id="arena" role="dialog" aria-modal="true" aria-labelledby="arenaTitle">
+  <div class="gz-box">
+    <div class="gz-box-top"><h3 id="arenaTitle">遊戲</h3><button class="gz-close" id="arenaClose" aria-label="關閉">✕</button></div>
+    <div class="gz-score"><span>得分 <b id="gzScore">0</b></span><span>回合 <b id="gzRound">1</b></span><span id="gzExtra"></span></div>
+    <p class="gz-msg" id="gzMsg"></p>
+    <div class="gz-stage" id="gzStage"></div>
+    <p class="gz-foot">所有聲音由瀏覽器即時合成，沒有下載任何音檔；第一次按下按鈕才會啟動音訊。</p>
+  </div>
+</div>
 
-
-
-
-<!-- UNIFIED FOOTER -->
-<style>
-.unified-footer{background:linear-gradient(135deg,#1e293b,#334155);color:#cbd5e1;padding:14px 24px;font-size:12px;font-family:"Microsoft JhengHei","PingFang TC",sans-serif;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 20px;border-top:3px solid;border-image:linear-gradient(90deg,#6366f1,#ec4899,#22c55e) 1;margin-top:20px}
-.unified-footer .uf-item{display:flex;align-items:center;gap:6px;white-space:nowrap}
-.unified-footer .uf-label{color:#64748b;font-weight:600}
-.unified-footer .uf-value{color:#e2e8f0;font-weight:700}
-.unified-footer .uf-sep{color:#475569}
-.unified-footer a{color:#7dd3fc;text-decoration:none;transition:color .2s}
-.unified-footer a:hover{color:#fff;text-decoration:underline}
-@media print{.unified-footer{display:none!important}}
-</style>
-<footer class="unified-footer"><div class="unified-credit">規劃 | 設計 | 開發 | 整合行銷 : 舒安境工作室 Line: g-FTLSqJAR Tel: 0968-222201 <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></div></footer>
-<!-- /UNIFIED FOOTER -->
+<footer></footer>
 
 <script>
+/* ===================== 音訊工具（Web Audio 即時合成） ===================== */
+var AC = null;
+function actx() {
+  if (!AC) { var C = window.AudioContext || window.webkitAudioContext; AC = new C(); }
+  if (AC.state === 'suspended') AC.resume();
+  return AC;
+}
+function tone(freq, dur, opt) {
+  opt = opt || {};
+  var c = actx(), t0 = c.currentTime + (opt.delay || 0);
+  var g = c.createGain();
+  g.connect(c.destination);
+  var peak = opt.gain || 0.2, atk = opt.attack || 0.012, rel = opt.release || 0.16;
+  g.gain.setValueAtTime(0.0001, t0);
+  g.gain.linearRampToValueAtTime(peak, t0 + atk);
+  g.gain.setValueAtTime(peak, Math.max(t0 + atk, t0 + dur - rel));
+  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  var harm = opt.harm || [1];
+  harm.forEach(function (w, i) {
+    if (!w) return;
+    var o = c.createOscillator(), gg = c.createGain();
+    o.type = opt.type || 'sine';
+    o.frequency.value = freq * (i + 1);
+    gg.gain.value = w;
+    o.connect(gg); gg.connect(g);
+    o.start(t0); o.stop(t0 + dur + 0.03);
+  });
+}
+function noiseHit(dur, gain) {
+  var c = actx(), n = Math.floor(c.sampleRate * dur);
+  var buf = c.createBuffer(1, n, c.sampleRate), d = buf.getChannelData(0);
+  for (var i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 2);
+  var s = c.createBufferSource(), g = c.createGain();
+  s.buffer = buf; g.gain.value = gain || 0.12;
+  s.connect(g); g.connect(c.destination); s.start();
+}
 
+/* ===================== 遊戲面板框架 ===================== */
+var arena = document.getElementById('arena'),
+    stage = document.getElementById('gzStage'),
+    msgEl = document.getElementById('gzMsg'),
+    scoreEl = document.getElementById('gzScore'),
+    roundEl = document.getElementById('gzRound'),
+    extraEl = document.getElementById('gzExtra'),
+    titleEl = document.getElementById('arenaTitle'),
+    current = null;
 
+function setScore(v) { scoreEl.textContent = v; }
+function setRound(v) { roundEl.textContent = v; }
+function setExtra(t) { extraEl.textContent = t || ''; }
+function say(t, kind) { msgEl.textContent = t || ''; msgEl.className = 'gz-msg' + (kind ? ' ' + kind : ''); }
+function clearStage() { stage.innerHTML = ''; }
+function addBtn(label, cls) {
+  var b = document.createElement('button');
+  b.type = 'button'; b.textContent = label;
+  if (cls) b.className = cls;
+  stage.appendChild(b);
+  return b;
+}
+function optGrid(labels, onPick) {
+  var g = document.createElement('div');
+  g.className = 'gz-opts';
+  labels.forEach(function (lb) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = lb;
+    b.onclick = function () { onPick(lb, b); };
+    g.appendChild(b);
+  });
+  stage.appendChild(g);
+  return g;
+}
+function later(fn, ms) { var t = setTimeout(fn, ms); if (current) current.timers.push(t); return t; }
+function closeGame() {
+  if (current) { current.timers.forEach(function (t) { clearTimeout(t); clearInterval(t); }); current = null; }
+  arena.classList.remove('on');
+  document.body.style.overflow = '';
+}
+function openGame(key) {
+  var def = GAMES[key];
+  if (!def) return;
+  closeGame();
+  current = { timers: [], key: key };
+  titleEl.textContent = def.title;
+  setScore(0); setRound(1); setExtra('');
+  say(''); clearStage();
+  arena.classList.add('on');
+  document.body.style.overflow = 'hidden';
+  def.start();
+}
+document.getElementById('arenaClose').onclick = closeGame;
+arena.addEventListener('click', function (e) { if (e.target === arena) closeGame(); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && arena.classList.contains('on')) closeGame(); });
+
+/* ===================== 共用資料 ===================== */
+var NOTE_NAMES = ['Do', 'Re', 'Mi', 'Sol'];
+var INTERVALS = [
+  { n: 2, name: '大二度' }, { n: 3, name: '小三度' }, { n: 5, name: '完全四度' },
+  { n: 6, name: '三全音' }, { n: 7, name: '完全五度' }, { n: 9, name: '大六度' }, { n: 12, name: '八度' }
+];
+var TIMBRES = [
+  { name: '長笛', opt: { type: 'sine', harm: [1, 0.13, 0.05], gain: 0.2 } },
+  { name: '小提琴', opt: { type: 'sawtooth', harm: [1], gain: 0.1 } },
+  { name: '管風琴', opt: { type: 'square', harm: [1, 0.5, 0.28, 0.16], gain: 0.09 } },
+  { name: '電鋼琴', opt: { type: 'triangle', harm: [1, 0.35, 0.12], gain: 0.18, release: 0.55 } }
+];
+function rnd(a, b) { return a + Math.random() * (b - a); }
+function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function freeze(g) { Array.prototype.forEach.call(g.querySelectorAll('button'), function (b) { b.disabled = true; }); }
+
+/* ===================== GAME 01 音高比大小 ===================== */
+var pitchState = { score: 0, round: 1, gap: 3 };
+function pitchRound() {
+  clearStage();
+  setRound(pitchState.round);
+  var base = rnd(196, 400), dir = Math.random() < 0.5 ? 1 : -1, gap = pitchState.gap;
+  var f2 = dir > 0 ? base * Math.pow(2, gap / 12) : base / Math.pow(2, gap / 12);
+  say('聽兩個音，第二個比第一個高，還是低？');
+  function pair() {
+    tone(base, 0.65, { harm: [1, 0.25], gain: 0.18 });
+    later(function () { tone(f2, 0.65, { harm: [1, 0.25], gain: 0.18 }); }, 780);
+  }
+  pair();
+  later(function () {
+    var g = optGrid(['比較高', '比較低'], function (lab) {
+      freeze(g);
+      var ans = dir > 0 ? '比較高' : '比較低';
+      if (lab === ans) {
+        pitchState.score++; setScore(pitchState.score);
+        pitchState.round++; pitchState.gap = Math.max(1, pitchState.gap - 0.5);
+        say('答對了，音距縮小到 ' + pitchState.gap.toFixed(1) + ' 個半音。', 'ok');
+      } else {
+        pitchState.round++; pitchState.gap = Math.min(7, pitchState.gap + 0.5);
+        say('差一點，答案是' + ans + '。音距放大到 ' + pitchState.gap.toFixed(1) + ' 個半音。', 'bad');
+      }
+      later(pitchRound, 1500);
+    });
+    addBtn('再聽一次', 'gz-big').onclick = pair;
+  }, 1900);
+}
+
+/* ===================== GAME 02 節奏穩定度 ===================== */
+var tempoKey = null;
+function tempoGame() {
+  clearStage();
+  if (tempoKey) { document.removeEventListener('keydown', tempoKey); tempoKey = null; }
+  var bpm = Math.round(rnd(84, 112)), beat = 60000 / bpm, beats = 8, taps = [], started = 0, running = false;
+  setExtra('目標 ' + bpm + ' BPM');
+  say('節拍器走八拍，跟著按「拍」。越準越好。');
+  var btn = addBtn('準備…', 'gz-big');
+  btn.disabled = true;
+  function tap() {
+    if (!running) return;
+    var now = actx().currentTime * 1000;
+    taps.push(now - started);
+    noiseHit(0.03, 0.08); tone(660, 0.03, { gain: 0.07 });
+  }
+  btn.onclick = tap;
+  tempoKey = function (e) { if (e.code === 'Space' && arena.classList.contains('on')) { e.preventDefault(); tap(); } };
+  document.addEventListener('keydown', tempoKey);
+  later(function () {
+    btn.disabled = false; btn.textContent = '跟著按（空白鍵也可以）';
+    started = actx().currentTime * 1000; running = true;
+    for (var i = 0; i < beats; i++) {
+      (function (k) {
+        later(function () {
+          noiseHit(0.05, k === 0 ? 0.16 : 0.11);
+          tone(k === 0 ? 1320 : 990, 0.045, { gain: 0.1 });
+        }, k * beat);
+      })(i);
+    }
+    later(finish, beats * beat + 60);
+  }, 700);
+  function finish() {
+    running = false;
+    if (tempoKey) { document.removeEventListener('keydown', tempoKey); tempoKey = null; }
+    if (taps.length < 3) { say('至少要按三拍才算分，再試一次。', 'bad'); btn.textContent = '重新開始'; btn.onclick = tempoGame; return; }
+    var devs = taps.map(function (t) { return Math.abs(t - Math.round(t / beat) * beat); });
+    var avg = devs.reduce(function (a, b) { return a + b; }, 0) / devs.length;
+    var acc = Math.max(0, Math.min(100, Math.round(100 - avg / 2.2)));
+    setScore(acc);
+    var word = acc >= 88 ? '職業級穩定' : acc >= 72 ? '很不錯，繼續' : acc >= 55 ? '有跟上，再多練' : '先聽滿八拍，不要急';
+    say('平均誤差 ' + Math.round(avg) + ' 毫秒，穩定度 ' + acc + ' 分：' + word, acc >= 72 ? 'ok' : 'bad');
+    btn.textContent = '再玩一次'; btn.onclick = tempoGame;
+  }
+}
+
+/* ===================== GAME 03 音程猜謎 ===================== */
+var intvState = { score: 0, round: 1 };
+function intervalRound() {
+  clearStage();
+  setRound(intvState.round);
+  var target = pick(INTERVALS), base = rnd(220, 330), f2 = base * Math.pow(2, target.n / 12);
+  say('這兩個音是什麼音程？');
+  function pair() {
+    tone(base, 0.55, { harm: [1, 0.2], gain: 0.18 });
+    later(function () { tone(f2, 0.55, { harm: [1, 0.2], gain: 0.18 }); }, 680);
+  }
+  pair();
+  var options = [target.name];
+  var pool = shuffle(INTERVALS.filter(function (i) { return i.n !== target.n; }).map(function (i) { return i.name; }));
+  while (options.length < 4) options.push(pool.pop());
+  later(function () {
+    var g = optGrid(shuffle(options), function (lab) {
+      freeze(g);
+      if (lab === target.name) { intvState.score++; setScore(intvState.score); say('對，就是' + target.name + '。', 'ok'); }
+      else { say('不是' + lab + '，正確是' + target.name + '。', 'bad'); }
+      intvState.round++;
+      later(intervalRound, 1400);
+    });
+    addBtn('再聽一次', 'gz-big').onclick = pair;
+  }, 1500);
+}
+
+/* ===================== GAME 04 音色聽辨 ===================== */
+var timState = { score: 0, round: 1 };
+function timbreRound() {
+  clearStage();
+  setRound(timState.round);
+  var target = pick(TIMBRES), f = rnd(392, 523);
+  say('聽這個音，是哪種樂器？');
+  function play() { later(function () { tone(f, 1.0, target.opt); }, 220); }
+  play();
+  var g = optGrid(TIMBRES.map(function (t) { return t.name; }), function (lab) {
+    freeze(g);
+    if (lab === target.name) { timState.score++; setScore(timState.score); say('聽對了，這是' + target.name + '。', 'ok'); }
+    else { say('這是' + target.name + '，不是' + lab + '。', 'bad'); }
+    timState.round++;
+    later(timbreRound, 1500);
+  });
+  addBtn('再聽一次', 'gz-big').onclick = play;
+}
+
+/* ===================== GAME 05 記憶旋律 ===================== */
+var mem = { seq: [], level: 1, input: 0, locked: true, btns: null,
+  freqs: [261.63, 293.66, 329.63, 392.0], colors: ['#FFD84D', '#FFA53C', '#FF7A4F', '#E8481C'] };
+function memoryGame() {
+  clearStage();
+  mem.seq = []; mem.level = 1; mem.input = 0; mem.locked = true; mem.btns = [];
+  setScore(0); setRound(1); setExtra('關卡 1');
+  say('看四個音格亮起，記住順序，然後照順序按回去。');
+  var pads = document.createElement('div');
+  pads.className = 'gz-pads';
+  for (var i = 0; i < 4; i++) {
+    (function (k) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = NOTE_NAMES[k];
+      b.style.background = mem.colors[k];
+      b.onclick = function () { memPress(k); };
+      pads.appendChild(b); mem.btns.push(b);
+    })(i);
+  }
+  stage.appendChild(pads);
+  var go = addBtn('開始這段旋律', 'gz-big');
+  go.onclick = function () { go.disabled = true; nextMemoryLevel(); };
+}
+function memFlash(k, when) {
+  later(function () {
+    tone(mem.freqs[k], 0.34, { harm: [1, 0.28], gain: 0.19 });
+    var b = mem.btns[k];
+    if (b) { b.classList.add('lit'); later(function () { if (b) b.classList.remove('lit'); }, 220); }
+  }, when);
+}
+function nextMemoryLevel() {
+  mem.locked = true; mem.input = 0;
+  mem.seq.push(Math.floor(Math.random() * 4));
+  setExtra('關卡 ' + mem.level + '（' + mem.seq.length + ' 個音）');
+  say('注意聽…');
+  mem.seq.forEach(function (k, idx) { memFlash(k, 460 + idx * 440); });
+  later(function () { mem.locked = false; say('換你按：' + mem.seq.length + ' 個音。'); }, 460 + mem.seq.length * 440);
+}
+function memPress(k) {
+  if (mem.locked) return;
+  tone(mem.freqs[k], 0.3, { harm: [1, 0.28], gain: 0.19 });
+  var b = mem.btns[k];
+  if (b) { b.classList.add('lit'); later(function () { if (b) b.classList.remove('lit'); }, 170); }
+  if (mem.seq[mem.input] === k) {
+    mem.input++;
+    if (mem.input === mem.seq.length) {
+      setScore(mem.level);
+      mem.level++; setRound(mem.level);
+      say('過關，下一段多一個音。', 'ok');
+      mem.locked = true;
+      later(nextMemoryLevel, 900);
+    }
+  } else {
+    say('錯了。你記到第 ' + mem.seq.length + ' 個音的段落。', 'bad');
+    mem.locked = true;
+    var again = addBtn('重來一次', 'gz-big');
+    again.onclick = function () { again.disabled = true; memoryGame(); };
+  }
+}
+
+/* ===================== GAME 06 樂理快問 ===================== */
+var THEORY = [
+  { q: '一個全音符，等於幾個四分音符？', a: '4 個', o: ['1 個', '2 個', '4 個', '8 個'], e: '全音符 = 2 個二分音符 = 4 個四分音符。' },
+  { q: '拍號 3/4 代表什麼？', a: '每小節三拍，四分音符為一拍', o: ['每小節三拍，四分音符為一拍', '每小節四拍，三分音符為一拍', '每分鐘三拍', '三個聲部'], e: '上面的數字是每小節拍數，下面指定哪種音符算一拍。' },
+  { q: '術語「Adagio」大約是多快？', a: '慢板', o: ['急板', '快板', '慢板', '中板'], e: 'Adagio 約每分鐘 66–76 拍，比 Andante 更慢。' },
+  { q: '樂譜上的「p」表示什麼？', a: '小聲', o: ['小聲', '大聲', '漸快', '延長'], e: 'p 是 piano（弱），f 是 forte（強）。' },
+  { q: '小提琴屬於哪一個樂器家族？', a: '弦樂', o: ['木管', '銅管', '弦樂', '打擊'], e: '靠弓摩擦弦發聲，屬於弦樂家族。' },
+  { q: '一個八度之間有幾個半音？', a: '12 個', o: ['7 個', '10 個', '12 個', '14 個'], e: '十二平均律把一個八度切成 12 個相等的半音。' },
+  { q: 'C 大調音階的第三個音是？', a: 'Mi（E）', o: ['Re（D）', 'Mi（E）', 'Fa（F）', 'Sol（G）'], e: 'C–D–E–F–G–A–B，第三個音是 E。' },
+  { q: '「Crescendo」是什麼意思？', a: '漸強', o: ['漸弱', '漸強', '漸慢', '斷奏'], e: 'cresc. 是音量逐漸變大；漸弱寫作 diminuendo。' }
+];
+function theoryGame() {
+  clearStage();
+  var quiz = shuffle(THEORY), idx = 0, score = 0;
+  setExtra('共 8 題');
+  function nextQ() {
+    if (idx >= quiz.length) {
+      setScore(score);
+      clearStage();
+      say('八題答完，你答對 ' + score + ' 題。' + (score >= 6 ? '耳朵和腦子都在線上。' : '看一下解說再玩一輪，會記得更快。'), score >= 6 ? 'ok' : 'bad');
+      addBtn('再玩一次', 'gz-big').onclick = function () { theoryGame(); };
+      return;
+    }
+    var q = quiz[idx];
+    setRound(idx + 1);
+    say(q.q);
+    var g = optGrid(shuffle(q.o), function (lab) {
+      freeze(g);
+      if (lab === q.a) { score++; setScore(score); say('答對。' + q.e, 'ok'); }
+      else { say('正確答案：' + q.a + '。' + q.e, 'bad'); }
+      idx++;
+      later(nextQ, 1750);
+    });
+  }
+  nextQ();
+}
+
+/* ===================== 註冊與啟動 ===================== */
+var GAMES = {
+  pitch: { title: '音高比大小', start: function () { pitchState = { score: 0, round: 1, gap: 3 }; pitchRound(); } },
+  tempo: { title: '節奏穩定度', start: function () { tempoGame(); } },
+  interval: { title: '音程猜謎', start: function () { intvState = { score: 0, round: 1 }; intervalRound(); } },
+  timbre: { title: '音色聽辨', start: function () { timState = { score: 0, round: 1 }; timbreRound(); } },
+  memory: { title: '記憶旋律', start: function () { memoryGame(); } },
+  theory: { title: '樂理快問', start: function () { theoryGame(); } }
+};
+Array.prototype.forEach.call(document.querySelectorAll('[data-game]'), function (b) {
+  b.addEventListener('click', function () { openGame(b.getAttribute('data-game')); });
+});
+
+/* 主題切換 + 側邊選單 */
+(function () {
+  var root = document.documentElement, KEY = 'audizooTheme';
+  function apply(t) { root.setAttribute('data-theme', t); }
+  var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  apply(saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  var btn = document.getElementById('themeToggle');
+  if (btn) btn.addEventListener('click', function () {
+    var next = (root.getAttribute('data-theme') === 'dark') ? 'light' : 'dark';
+    apply(next); try { localStorage.setItem(KEY, next); } catch (e) {}
+  });
+  var side = document.getElementById('side'), ov = document.getElementById('overlay');
+  function close() { if (side) side.classList.remove('open'); if (ov) ov.classList.remove('show'); document.body.style.overflow = ''; }
+  function open() { if (side) side.classList.add('open'); if (ov) ov.classList.add('show'); document.body.style.overflow = 'hidden'; }
+  var h = document.getElementById('hamb'); if (h) h.addEventListener('click', open);
+  var c = document.getElementById('sideClose'); if (c) c.addEventListener('click', close);
+  if (ov) ov.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
 </script>
-
-<div class="site-credit-bar-zhangshuxin" style="background:#2c2418;color:#f0e6d2;text-align:center;padding:10px 16px;font-size:13px;font-family:'Microsoft JhengHei',sans-serif;margin-top:24px;line-height:1.7">
-  規劃設計開發：<b style="color:#e0b56a">舒安境</b>　·　Line：<b style="color:#e0b56a">331.today</b>　·　📱 0968-222201
-</div>
+<script src="../assets/audizoo-nav.js?v=20261220j" defer></script>
 </body>
 </html>

@@ -1,23 +1,14 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://audizoo.com/ComposerId/interactive/05_hotspots.html"/>
     <meta property="og:locale" content="zh_TW"/>
     <meta property="og:site_name" content="Audizoo"/>
-    <meta property="og:image" content="https://audizoo.com/assets/og.png"/>
-    <meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
-    <link rel="icon" type="image/x-icon" href="../../favicon.svg"/>
     <meta name="theme-color" content="#1a1a2e"/>
   <meta name="description" content="點擊探索熱區 | 用音訊找作曲家">
-<link rel="canonical" href="05_hotspots.html">
+<link rel="canonical" href="https://audizoo.com/ComposerId/interactive/05_hotspots">
 <meta name="robots" content="index,follow">
-<meta property="og:title" content="點擊探索熱區 | 用音訊找作曲家">
-<meta property="og:description" content="點擊探索熱區 | 用音訊找作曲家">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="點擊探索熱區 | 用音訊找作曲家">
-<meta name="twitter:description" content="點擊探索熱區 | 用音訊找作曲家">
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>點擊探索熱區 | 用音訊找作曲家</title>
@@ -83,6 +74,18 @@ body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;background:var(-
  "url": "05_hotspots.html"
 }
 </script>
+<meta property="og:title" content="點擊探索熱區 | 用音訊找作曲家">
+<meta property="og:description" content="點擊探索熱區 | 用音訊找作曲家">
+<meta property="og:image" content="https://audizoo.com/assets/og/og-composerid.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="點擊探索熱區 | 用音訊找作曲家">
+<meta name="twitter:description" content="點擊探索熱區 | 用音訊找作曲家">
+
+<meta name="twitter:image" content="https://audizoo.com/assets/og/og-composerid.png">
+<link rel="icon" type="image/svg+xml" href="../../favicon-composerid.svg">
 </head>
 <body>
 <header class="header">
@@ -98,7 +101,7 @@ body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;background:var(-
     <div><i class="fas fa-hand-pointer" style="font-size:2rem;margin-bottom:.5rem;display:block"></i><span data-i18n="hint">點擊地圖上的閃亮圓點探索各個熱區</span></div>
   </div>
 </main>
-<footer class="footer"><div class="unified-credit">規劃 | 設計 | 開發 | 整合行銷 : 舒安境工作室 Line: g-FTLSqJAR Tel: 0968-222201 <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></div></footer>
+<footer class="footer"><div class="unified-credit">規劃 | 設計 | 開發 | 整合行銷 : 舒安境工作室 Line: 331.today Tel: 0968-222201 <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></div></footer>
 <script>
 const SITE_CONFIG = {
   "siteName": "用音訊找作曲家",
@@ -725,5 +728,27 @@ function showInfo(idx,dot){
 }
 renderHotspots();
 </script>
-</body>
+<script id="local-file-preview">
+(function(){
+  if (location.protocol !== 'file:') return;
+  var ext = /\.(html?|xhtml|xml|txt|css|js|json|png|jpe?g|webp|svg|gif|ico|pdf|mp4|webm|mp3|wav|woff2?|ttf|otf|zip|webmanifest)$/i;
+  function fix(){
+    var as = document.querySelectorAll('a[href]');
+    for (var i = 0; i < as.length; i++){
+      var a = as[i], h = a.getAttribute('href');
+      if (!h) continue;
+      if (/^(?:https?:|mailto:|tel:|javascript:|data:|#|\/\/)/i.test(h)) continue;
+      if (h.charAt(0) === '/') continue;
+      var hash = '', query = '', p = h;
+      var hi = p.indexOf('#'); if (hi >= 0) { hash = p.slice(hi); p = p.slice(0, hi); }
+      var qi = p.indexOf('?'); if (qi >= 0) { query = p.slice(qi); p = p.slice(0, qi); }
+      if (p === '' || p === '.' || p === './') { a.setAttribute('href', 'index.html' + query + hash); continue; }
+      if (ext.test(p)) continue;
+      if (p.slice(-1) === '/') p = p + 'index.html'; else p = p + '.html';
+      a.setAttribute('href', p + query + hash);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix); else fix();
+})();
+</script></body>
 </html>
