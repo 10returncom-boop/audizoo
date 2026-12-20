@@ -419,11 +419,15 @@ html.az-shell .az-more:hover{color:var(--accent);border-color:var(--accent);}
 /* 六站卡 */
 html.az-shell .az-stations{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
 html.az-shell .az-card{
-  display:flex;flex-direction:column;text-decoration:none;background:var(--surface);
+  display:flex;flex-direction:column;text-decoration:none;
+  background:linear-gradient(180deg,#FFD79E 0%,#FFE6C4 16%,#FFF7EC 44%,#FFFFFF 76%,#FFFFFF 100%);
   border-radius:22px;box-shadow:var(--shadow-s);border:1px solid var(--line);
   overflow:hidden;transition:.2s var(--ease);
 }
-html.az-shell .az-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-m);border-color:var(--line-2);}
+html.az-shell .az-card:hover{
+  transform:translateY(-5px);box-shadow:var(--shadow-m);border-color:var(--line-2);
+  background:linear-gradient(180deg,#FFD08F 0%,#FFE2BB 16%,#FFF5E7 44%,#FFFFFF 76%,#FFFFFF 100%);
+}
 html.az-shell .az-thumb{position:relative;padding:10px 10px 0;}
 html.az-shell .az-thumb img{
   width:100%;height:auto;display:block;border-radius:15px;aspect-ratio:16/10;object-fit:cover;background:var(--paper-2);
