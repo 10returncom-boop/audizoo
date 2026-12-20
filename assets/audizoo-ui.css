@@ -478,6 +478,23 @@ html.az-shell .az-way .az-ico{
 html.az-shell .az-way .az-ico svg{width:24px;height:24px;color:var(--accent);stroke:currentColor;}
 html.az-shell .az-way h3{font-size:24px;font-weight:900;letter-spacing:-.02em;color:var(--ink);}
 html.az-shell .az-way p{font-size:14.5px;line-height:1.9;color:var(--ink-2);margin:8px 0 0;}
+/* 三種入園方式：可點卡片 */
+html.az-shell a.az-way{
+  display:block;text-decoration:none;color:inherit;
+  border:1px solid transparent;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease),background .18s var(--ease);
+}
+html.az-shell a.az-way:hover{
+  transform:translateY(-4px);background:var(--surface);border-color:var(--line-2);
+  box-shadow:0 18px 34px -26px rgba(60,40,20,.55);
+}
+html.az-shell a.az-way:hover h3{color:var(--accent-2);}
+html.az-shell .az-way .az-go2{
+  display:inline-flex;align-items:center;gap:6px;margin-top:14px;
+  font-size:13px;font-weight:900;color:var(--accent);letter-spacing:.02em;
+}
+html.az-shell .az-way .az-go2 svg{width:14px;height:14px;transition:transform .16s var(--ease);}
+html.az-shell a.az-way:hover .az-go2 svg{transform:translateX(3px);}
 
 /* 專欄（首頁 4 篇） */
 html.az-shell .az-posts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
