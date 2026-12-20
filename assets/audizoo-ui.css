@@ -684,14 +684,15 @@ html.az-shell a[title="返回audizoo"]{display:none!important}
 
 /* ---------- 16. 卡片系統：耐看漸層底 + 立體層次 ---------- */
 html.az-shell{
-  --card-g:linear-gradient(172deg,#FFF8EC 0%,#FFFCF4 26%,#FFFFFF 62%,#FFFFFF 100%);
-  --card-g-h:linear-gradient(172deg,#FFF1DA 0%,#FFFAF0 26%,#FFFFFF 62%,#FFFFFF 100%);
-  --card-e:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(120,90,50,.05),0 1px 2px rgba(25,23,19,.05),0 8px 18px -10px rgba(25,23,19,.18),0 22px 44px -26px rgba(140,95,45,.32);
-  --card-e-h:inset 0 1px 0 rgba(255,255,255,1),inset 0 -1px 0 rgba(120,90,50,.07),0 2px 4px rgba(25,23,19,.05),0 14px 26px -12px rgba(25,23,19,.2),0 34px 60px -30px rgba(140,95,45,.4);
+  --card-g:linear-gradient(168deg,#FFF7D6 0%,#FFEDB4 30%,#FFE0A0 60%,#FFD48C 100%);
+  --card-g-h:linear-gradient(168deg,#FFF3C4 0%,#FFE7A6 30%,#FFD892 60%,#FFCB7C 100%);
+  --card-e:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -2px 0 rgba(190,120,40,.10),0 2px 4px rgba(120,70,20,.10),0 10px 20px -12px rgba(120,70,20,.28),0 26px 50px -28px rgba(180,100,25,.38);
+  --card-e-h:inset 0 1.5px 0 #fff,inset 0 -2px 0 rgba(190,120,40,.14),0 3px 6px rgba(120,70,20,.10),0 18px 30px -14px rgba(120,70,20,.30),0 40px 70px -32px rgba(180,100,25,.45);
 }
 html.az-shell .az-stations,html.az-shell .az-ways,html.az-shell .az-posts,
 html.az-shell .sites,html.az-shell .way-grid{perspective:1400px;}
 
+html.az-shell a.card,
 html.az-shell .az-card,
 html.az-shell a.az-way,
 html.az-shell .az-post,
@@ -739,6 +740,7 @@ html.az-shell .gz-faq details{
 }
 
 @media(prefers-reduced-motion:reduce){
-  html.az-shell .az-card,html.az-shell a.az-way,html.az-shell .az-post,
+  html.az-shell a.card,
+html.az-shell .az-card,html.az-shell a.az-way,html.az-shell .az-post,
   html.az-shell .site,html.az-shell .way,html.az-shell .gz-card,html.az-shell .pl-card{transition:none;}
 }
