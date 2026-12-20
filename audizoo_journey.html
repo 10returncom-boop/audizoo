@@ -410,6 +410,20 @@ footer{background:var(--bg-soft);border-top:1px solid var(--line);margin-top:72p
 .sms-group a:hover{background:var(--bg-soft);color:var(--accent)}
 .sms-flag{font-style:normal;font-size:10px;background:var(--sun);color:#fff;border-radius:6px;padding:1px 6px;flex:none}
 @media(max-width:640px){.sms-pop{right:16px;left:16px;width:auto}.sms-fab{right:16px;bottom:16px}}
+/* --- 五站旅程 hero 底圖（az-journey-hero） --- */
+.journey-head{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:84px 34px 74px;border-radius:30px;border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,251,243,.60) 0%,rgba(255,251,243,.30) 48%,rgba(255,251,243,.88) 100%),#FFFBF3 url(assets/hero-journey.webp) center/cover no-repeat;
+  box-shadow:0 2px 4px rgba(120,70,20,.05),0 24px 54px -30px rgba(150,100,50,.42),inset 0 1px 0 rgba(255,255,255,.9);
+}
+.journey-head::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(122% 92% at 50% 54%,rgba(255,251,243,.84) 0%,rgba(255,251,243,.46) 44%,transparent 74%);}
+[data-theme="dark"] .journey-head{
+  border-color:#3A332B;
+  background:linear-gradient(180deg,rgba(33,29,25,.72) 0%,rgba(33,29,25,.52) 48%,rgba(33,29,25,.9) 100%),#221E1A url(assets/hero-journey.webp) center/cover no-repeat;
+}
+@media(max-width:820px){.journey-head{padding:58px 18px 48px;border-radius:22px}}
 </style>
 <button class="sms-fab" id="smsFab" aria-label="網站地圖" title="網站地圖">☰ 地圖</button>
 <div class="sms-pop" id="smsPop" role="dialog" aria-label="audizoo 網站地圖">
