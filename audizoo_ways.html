@@ -341,7 +341,12 @@ footer{background:var(--bg-soft);border-top:1px solid var(--line);margin-top:72p
 .sms-group a:hover{background:var(--bg-soft);color:var(--accent)}
 .sms-flag{font-style:normal;font-size:10px;background:var(--sun);color:#fff;border-radius:6px;padding:1px 6px;flex:none}
 @media(max-width:640px){.sms-pop{right:16px;left:16px;width:auto}.sms-fab{right:16px;bottom:16px}}
-</style>
+/* 頁面底圖（az-pagebg-1） */
+#page-ways{position:relative;isolation:isolate}
+#page-ways::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:100vw;height:min(680px,74vh);
+  background:linear-gradient(180deg,rgba(255,251,243,.28),rgba(255,251,243,.5)),url(assets/page-bg.webp) center top/cover no-repeat;opacity:1;z-index:-1;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 56%,rgba(0,0,0,.35) 82%,transparent 100%);
+  mask-image:linear-gradient(180deg,#000 0%,#000 56%,rgba(0,0,0,.35) 82%,transparent 100%)}</style>
 <button class="sms-fab" id="smsFab" aria-label="網站地圖" title="網站地圖">☰ 地圖</button>
 <div class="sms-pop" id="smsPop" role="dialog" aria-label="audizoo 網站地圖">
   <div class="sms-head">audizoo 網站地圖<span class="sms-close" id="smsClose" aria-label="關閉">✕</span></div>

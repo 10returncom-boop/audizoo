@@ -63,26 +63,7 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
 .modal.show{display:flex}
 .modal .box{background:var(--panel);border-radius:var(--radius);padding:20px;max-width:90vw;max-height:85vh;overflow-y:auto;min-width:300px}
 @media(max-width:768px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static}}
-/* 手機：分類改成橫向 chips（az-acc-m1） */
-@media(max-width:768px){
-  .layout{flex-direction:column}
-  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
-    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
-  .sidebar::-webkit-scrollbar{display:none}
-  .sidebar h3{display:none}
-  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
-  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
-  .main{padding:14px 12px!important}
-  html.az-shell .card.acc.open{grid-column:auto}
-  html.az-shell .stats{gap:8px}
-}/* 4x16 鼓機網格（az-seq-1） */
-html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
-html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
-html.az-shell .seqg .st:hover{border-color:var(--primary)}
-html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
-html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
-html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
-@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
+</style>
 
 <script type="application/ld+json">
 {
@@ -116,48 +97,10 @@ html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;
 /* audizoo hero title as button + readable text */
 .header h1{display:inline-block;background:#B6DCF6;color:#111!important;-webkit-text-fill-color:#111!important;-webkit-background-clip:initial!important;background-clip:initial!important;background-image:none!important;font-family:inherit;padding:.5em 1.1em;border-radius:999px;border:1.5px solid rgba(0,0,0,.12);box-shadow:0 6px 18px rgba(0,0,0,.2);padding:.35em .9em}
 .header .sub{color:#1a1a2e;background:rgba(255,255,255,.85);display:inline-block;padding:.3em .9em;border-radius:10px;opacity:1}
-/* 手機：分類改成橫向 chips（az-acc-m1） */
-@media(max-width:768px){
-  .layout{flex-direction:column}
-  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
-    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
-  .sidebar::-webkit-scrollbar{display:none}
-  .sidebar h3{display:none}
-  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
-  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
-  .main{padding:14px 12px!important}
-  html.az-shell .card.acc.open{grid-column:auto}
-  html.az-shell .stats{gap:8px}
-}/* 4x16 鼓機網格（az-seq-1） */
-html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
-html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
-html.az-shell .seqg .st:hover{border-color:var(--primary)}
-html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
-html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
-html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
-@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
+</style>
 <style>
 @media(max-width:760px){.header,.hero{background-image:none!important}}
-/* 手機：分類改成橫向 chips（az-acc-m1） */
-@media(max-width:768px){
-  .layout{flex-direction:column}
-  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
-    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
-  .sidebar::-webkit-scrollbar{display:none}
-  .sidebar h3{display:none}
-  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
-  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
-  .main{padding:14px 12px!important}
-  html.az-shell .card.acc.open{grid-column:auto}
-  html.az-shell .stats{gap:8px}
-}/* 4x16 鼓機網格（az-seq-1） */
-html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
-html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
-html.az-shell .seqg .st:hover{border-color:var(--primary)}
-html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
-html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
-html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
-@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
+</style>
 <meta property="og:title" content="音樂就是數學：把音符拆成幾何與比例｜audizoo 音樂動物園">
 <meta property="og:description" content="音階是頻率比例，和聲是整數比，節奏是分數。用互動實驗把樂理畫成圖形，看得見數字怎麼變成聲音。">
 <meta property="og:image" content="https://audizoo.com/assets/og/og-math.png">
@@ -246,14 +189,33 @@ body[data-theme="dark"] .card .acc-x b,body[data-theme="dark"] .acc-u>b{color:#A
   .main{padding:14px 12px!important}
   html.az-shell .card.acc.open{grid-column:auto}
   html.az-shell .stats{gap:8px}
-}/* 4x16 鼓機網格（az-seq-1） */
+}
+/* 4x16 鼓機網格（az-seq-1） */
 html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
 html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
 html.az-shell .seqg .st:hover{border-color:var(--primary)}
 html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
 html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
 html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
-@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
+@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}
+/* hero 底圖（az-hero-1） */
+html.az-shell .header{
+  position:relative;min-height:196px;padding:34px 30px!important;align-items:center!important;border-radius:0 0 28px 28px;
+  background-color:#4b46c9;
+  background-image:linear-gradient(96deg,rgba(58,48,190,.97) 0%,rgba(78,72,222,.94) 34%,rgba(110,88,232,.84) 50%,rgba(150,96,226,.6) 64%,rgba(196,100,200,.28) 80%,rgba(236,72,153,0) 94%),url("assets/hero-bg.webp")!important;
+  background-size:cover!important;background-position:right center!important;background-repeat:no-repeat!important;
+  box-shadow:0 20px 44px -34px rgba(49,46,129,.75);
+}
+html.az-shell .header h1{font-size:clamp(26px,3.4vw,38px)!important;letter-spacing:.01em!important;background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;border-radius:0!important;padding:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 16px rgba(40,32,120,.5)}
+html.az-shell .header .sub{font-size:14px!important;margin-top:4px!important;text-shadow:0 1px 10px rgba(40,32,120,.55)}
+html.az-shell .header .toolbar button{background:rgba(255,255,255,.92)!important;color:#3B3486!important;border:1px solid rgba(99,102,241,.3)!important;box-shadow:0 8px 18px -14px rgba(30,27,75,.7);font-weight:700}
+html.az-shell .header .toolbar button:hover{background:#fff!important;color:#221E52!important}
+@media(max-width:768px){
+  html.az-shell .header{min-height:0;padding:20px 18px!important;border-radius:0 0 20px 20px;
+    background-image:linear-gradient(165deg,rgba(58,48,190,.95) 0%,rgba(124,92,232,.82) 55%,rgba(236,72,153,.45) 100%),url("assets/hero-bg.webp")!important;
+    background-position:70% center!important}
+  html.az-shell .header h1{font-size:22px!important}
+}</style>
 </head>
 <body data-theme="light" data-base="../">
 <div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
@@ -270,7 +232,7 @@ html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;
 </div>
 
 
-<div class="header" style="background-image:url('assets/hero.webp');background-size:cover;background-position:center;background-repeat:no-repeat;">
+<div class="header">
   <div>
     <h1>🎵 音樂就是數學</h1>
     <div class="sub">Music = Math · 60 個互動實驗 · 從頻率到和聲，從節奏到視覺</div>
