@@ -16,11 +16,24 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://audizoo.com/MusicGames20/#page","url":"https://audizoo.com/MusicGames20/","name":"音樂遊戲場｜六款現在就能玩的音樂遊戲","description":"六款用耳朵玩的音樂小遊戲，直接在瀏覽器裡開，不需要下載或註冊。","isPartOf":{"@id":"https://audizoo.com/#website"},"inLanguage":"zh-Hant"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://audizoo.com/"},{"@type":"ListItem","position":2,"name":"音樂遊戲場","item":"https://audizoo.com/MusicGames20/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"玩這些遊戲需要先懂樂理嗎？","acceptedAnswer":{"@type":"Answer","text":"不需要。六款遊戲都是先聽、再判斷，規則一句話就懂；樂理會在玩的過程裡自然被記住。"}},{"@type":"Question","name":"需要耳機嗎？","acceptedAnswer":{"@type":"Answer","text":"建議戴耳機。音高、音程與音色辨識靠的是細微差異，耳機比筆電喇叭更容易聽出來。"}}]}]}</script>
 <style>
 /* 僅本頁：遊戲大廳與遊戲面板（殼層樣式來自 /assets/audizoo-ui.css） */
-.gz-hero{padding:44px 0 8px;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:46px;align-items:center}
-.gz-hero-media{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 10px 24px -14px rgba(25,23,19,.28),0 30px 60px -34px rgba(140,95,45,.4);background:var(--paper-2)}
-.gz-hero-media img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.gz-hero-media figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--ink-2);font-weight:700}
-@media(max-width:980px){.gz-hero{grid-template-columns:1fr;gap:26px}.gz-hero-media img{aspect-ratio:16/10}}
+/* hero：滿版大圖 + 左側文字 */
+.gz-hero{position:relative;display:flex;align-items:center;overflow:hidden;
+  width:100vw;margin-left:calc(50% - 50vw);margin-top:-8px;
+  min-height:min(660px,80vh);padding:0;border-bottom:1px solid var(--line)}
+.gz-hero-media{position:absolute;inset:0;margin:0;border:0;border-radius:0;background:var(--paper-2);box-shadow:none;overflow:hidden}
+.gz-hero-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.gz-hero::before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(90deg,rgba(255,251,243,.95) 0%,rgba(255,251,243,.9) 30%,rgba(255,251,243,.52) 47%,rgba(255,251,243,0) 67%)}
+.gz-hero-txt{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:80px 24px}
+.gz-hero-txt>*{max-width:590px}
+.gz-hero h1{text-shadow:0 1px 0 rgba(255,255,255,.6)}
+@media(max-width:980px){
+  .gz-hero{min-height:0;display:block;padding:0}
+  .gz-hero-media{position:relative;inset:auto;height:min(46vh,340px)}
+  .gz-hero::before{background:linear-gradient(180deg,rgba(255,251,243,0) 55%,rgba(255,251,243,.9) 100%)}
+  .gz-hero-txt{padding:26px 24px 34px}
+  .gz-hero-txt>*{max-width:none}
+}
 .gz-hero h1{font-family:var(--serif);font-size:clamp(34px,5.4vw,62px);line-height:1.12;letter-spacing:-.02em;margin:14px 0 18px}
 .gz-hero h1 em{font-style:normal;background:linear-gradient(transparent 64%,var(--sun) 64%,var(--sun) 92%,transparent 92%);padding:0 3px;margin:0 -3px}
 .gz-hero p{max-width:56ch;color:var(--ink-2);font-size:17px;line-height:1.95}
