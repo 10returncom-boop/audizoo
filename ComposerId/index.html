@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="az-shell">
 <head>
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://audizoo.com/ComposerId/"/>
@@ -13,6 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>用音訊找音樂家：從聲音辨識作曲家｜audizoo 音樂動物園</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../assets/audizoo-ui.css?v=20261220p">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900;900&display=swap');
 
@@ -948,8 +949,32 @@ input, textarea, [contenteditable="true"] {
 
 <meta name="twitter:image" content="https://audizoo.com/assets/og/og-composerid.png">
 <link rel="icon" type="image/svg+xml" href="../favicon-composerid.svg">
+<script src="../assets/audizoo-nav.js?v=20261220p" defer></script>
+<style>#audizoo-backnav{display:none !important}/* az-fix-5 */
+@media(max-width:600px){
+  .header{flex-wrap:wrap !important;gap:8px !important;padding:12px 16px !important}
+  .header h1{font-size:16px !important}
+  .header .sub{display:none !important}
+  .board{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px !important}
+  .main{padding:14px 12px !important}
+  .card,section,main{max-width:100% !important}
+  .topbar-in{padding:0 16px !important}
+}
+/* az-fix-4 */
+.hero p{max-width:680px!important;margin:14px auto 0!important;border-radius:16px!important;box-shadow:0 6px 20px rgba(25,23,19,.08)!important;line-height:1.9!important}
+.hero-cta{background:linear-gradient(180deg,#FF7A1F,#FF5A2B 60%,#E8481C)!important;color:#fff!important;border:0!important;box-shadow:0 8px 22px rgba(232,72,28,.28)!important;padding:14px 30px!important;border-radius:999px!important;font-weight:800!important}
+.hero-cta *{color:#fff!important}
+.hero{background-size:cover!important}/* az-fix-2 */.hero h1{background:none!important;background-image:none!important;color:#20180B!important;-webkit-text-fill-color:#20180B!important;padding:0!important;border-radius:0!important;font-size:clamp(2.2rem,5.2vw,3.9rem)!important;letter-spacing:-.02em!important;line-height:1.15!important}
+.hero-badge{background:rgba(255,255,255,.9)!important;color:#413B2F!important;border-radius:999px!important}
+.hero p{background:rgba(255,255,255,.8)!important;color:#413B2F!important;padding:.6em 1.2em!important}.header{position:static !important}</style>
 </head>
-<body>
+<body data-base="../">
+<div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
+<div class="overlay" id="overlay"></div>
+<aside class="side" id="side" aria-label="側邊選單"><div class="side-head"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><button class="iconbtn" id="sideClose" aria-label="關閉選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav class="side-nav" aria-label="側邊選單"></nav><div class="side-foot">audizoo · 音樂動物園<br>用玩、用看、用找，重新愛上音樂</div></aside>
+
+<div class="wrap"><div class="crumb" aria-label="麵包屑"><a href="../">首頁</a><span class="sep">›</span><span class="now">用音訊找作曲家</span></div></div>
+
 <!-- audizoo 返回導覽 + 網站地圖（右下角） -->
 <div id="audizoo-backnav" style="position:fixed;left:24px;bottom:24px;z-index:99999;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;font-family:'Noto Sans SC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;">
 <a href="javascript:history.back();" title="回上頁" style="display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;background:#000;color:#fff;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.2);">← 回上頁</a>
@@ -1980,5 +2005,6 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix); else fix();
 })();
-</script></body>
+</script><script>(function(){var s=document.getElementById('side'),o=document.getElementById('overlay');function c(){if(s)s.classList.remove('open');if(o)o.classList.remove('show');document.body.style.overflow='';}function op(){if(s)s.classList.add('open');if(o)o.classList.add('show');document.body.style.overflow='hidden';}var h=document.getElementById('hamb');if(h)h.addEventListener('click',op);var x=document.getElementById('sideClose');if(x)x.addEventListener('click',c);if(o)o.addEventListener('click',c);document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+</body>
 </html>

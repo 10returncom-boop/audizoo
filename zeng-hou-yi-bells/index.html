@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="az-shell">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +9,7 @@
 <meta property="og:site_name" content="欣矩陣 ∞ 欣媒體">
 <meta property="og:url" content="https://9return.com.tw/zeng-hou-yi-bells/index.html">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/audizoo-ui.css?v=20261220p">
 <style>
 /* ===== 主題變數 ===== */
 :root{
@@ -1121,8 +1122,28 @@ input, textarea, [contenteditable="true"] {
 
 <meta name="twitter:image" content="https://audizoo.com/assets/og/og-bells.png">
 <link rel="icon" type="image/svg+xml" href="../favicon-bells.svg">
+<script src="../assets/audizoo-nav.js?v=20261220p" defer></script>
+<style>#audizoo-backnav{display:none !important}/* az-fix-5 */
+@media(max-width:600px){
+  .header{flex-wrap:wrap !important;gap:8px !important;padding:12px 16px !important}
+  .header h1{font-size:16px !important}
+  .header .sub{display:none !important}
+  .board{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px !important}
+  .main{padding:14px 12px !important}
+  .card,section,main{max-width:100% !important}
+  .topbar-in{padding:0 16px !important}
+}
+/* az-fix-2 */.fixed-header{display:none!important}
+.sidebar{top:70px!important;bottom:0!important;height:auto!important}
+.main{padding-top:0!important}.fixed-header{position:static !important}.hero{padding-top:28px !important}</style>
 </head>
-<body>
+<body data-base="../">
+<div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
+<div class="overlay" id="overlay"></div>
+<aside class="side" id="side" aria-label="側邊選單"><div class="side-head"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><button class="iconbtn" id="sideClose" aria-label="關閉選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav class="side-nav" aria-label="側邊選單"></nav><div class="side-foot">audizoo · 音樂動物園<br>用玩、用看、用找，重新愛上音樂</div></aside>
+
+<div class="wrap"><div class="crumb" aria-label="麵包屑"><a href="../">首頁</a><span class="sep">›</span><span class="now">曾侯乙編鐘</span></div></div>
+
 <!-- audizoo 返回導覽 + 網站地圖（右下角） -->
 <div id="audizoo-backnav" style="position:fixed;left:24px;bottom:24px;z-index:99999;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;font-family:'Noto Sans SC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif;">
 <a href="javascript:history.back();" title="回上頁" style="display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;background:#000;color:#fff;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.2);">← 回上頁</a>
@@ -6811,5 +6832,6 @@ function showBayinDetail(idx){
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix); else fix();
 })();
-</script></body>
+</script><script>(function(){var s=document.getElementById('side'),o=document.getElementById('overlay');function c(){if(s)s.classList.remove('open');if(o)o.classList.remove('show');document.body.style.overflow='';}function op(){if(s)s.classList.add('open');if(o)o.classList.add('show');document.body.style.overflow='hidden';}var h=document.getElementById('hamb');if(h)h.addEventListener('click',op);var x=document.getElementById('sideClose');if(x)x.addEventListener('click',c);if(o)o.addEventListener('click',c);document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+</body>
 </html>

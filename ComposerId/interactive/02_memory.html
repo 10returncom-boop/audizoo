@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="az-shell">
 <head>
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://audizoo.com/ComposerId/interactive/02_memory.html"/>
@@ -13,6 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>翻牌記憶遊戲 | 用音訊找作曲家</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../../assets/audizoo-ui.css?v=20261220p">
 <style>
 :root{--primary:#6366f1;--accent:#a855f7;--bg:#f0f4f8;--card:#fff;--text:#1a1a2e;--muted:#6b7280;--border:#e2e8f0;--radius:14px}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -89,8 +90,34 @@ body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;background:var(-
 
 <meta name="twitter:image" content="https://audizoo.com/assets/og/og-composerid.png">
 <link rel="icon" type="image/svg+xml" href="../../favicon-composerid.svg">
+<script src="../../assets/audizoo-nav.js?v=20261220p" defer></script>
+<style>#audizoo-backnav{display:none !important}/* az-fix-5 */
+@media(max-width:600px){
+  .header{flex-wrap:wrap !important;gap:8px !important;padding:12px 16px !important}
+  .header h1{font-size:16px !important}
+  .header .sub{display:none !important}
+  .board{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px !important}
+  .main{padding:14px 12px !important}
+  .card,section,main{max-width:100% !important}
+  .topbar-in{padding:0 16px !important}
+}
+/* az-fix-3 */
+.header{background:#fff !important;background-image:none !important;color:#20180B !important;border-bottom:1px solid #EDE2CC !important;box-shadow:0 1px 0 rgba(0,0,0,.02) !important;padding:16px 24px !important}
+.header h1{color:#20180B !important;font-size:20px !important;letter-spacing:0 !important;margin:0 !important}
+.header .sub,.header p{color:#7A7161 !important;opacity:1 !important;font-size:13px !important}
+.header .lang-btn,.header button{background:#FFF3DF !important;color:#20180B !important;border:1px solid #EDE2CC !important}
+.header .lang-btn:hover,.header button:hover{background:#FFE6C4 !important}
+body{background:#FFFBF3 !important}
+.card,.panel{background:#fff !important;border:1px solid #EDE2CC !important;box-shadow:0 2px 10px rgba(25,23,19,.05) !important}
+.header{position:static !important}</style>
 </head>
-<body>
+<body data-base="../../">
+<div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
+<div class="overlay" id="overlay"></div>
+<aside class="side" id="side" aria-label="側邊選單"><div class="side-head"><a class="brand" href="../../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><button class="iconbtn" id="sideClose" aria-label="關閉選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav class="side-nav" aria-label="側邊選單"></nav><div class="side-foot">audizoo · 音樂動物園<br>用玩、用看、用找，重新愛上音樂</div></aside>
+
+<div class="wrap"><div class="crumb" aria-label="麵包屑"><a href="../../">首頁</a><span class="sep">›</span><span class="now">互動練習 › 記憶翻牌</span></div></div>
+
 <header class="header">
   <h1><i class="fas fa-clone"></i> <span data-i18n="title">翻牌記憶遊戲</span></h1>
 <p>翻牌記憶遊戲 | 用音訊找作曲家。</p>
@@ -780,5 +807,6 @@ initGame();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix); else fix();
 })();
-</script></body>
+</script><script>(function(){var s=document.getElementById('side'),o=document.getElementById('overlay');function c(){if(s)s.classList.remove('open');if(o)o.classList.remove('show');document.body.style.overflow='';}function op(){if(s)s.classList.add('open');if(o)o.classList.add('show');document.body.style.overflow='hidden';}var h=document.getElementById('hamb');if(h)h.addEventListener('click',op);var x=document.getElementById('sideClose');if(x)x.addEventListener('click',c);if(o)o.addEventListener('click',c);document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+</body>
 </html>

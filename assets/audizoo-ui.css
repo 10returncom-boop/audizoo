@@ -99,11 +99,11 @@ html.az-shell body{
 }
 html.az-shell *{box-sizing:border-box;}
 html.az-shell img{max-width:100%;}
-html.az-shell h1,html.az-shell h2,html.az-shell h3,html.az-shell h4,html.az-shell h5{
+html.az-shell :where(h1,h2,h3,h4,h5){
   font-family:var(--sans);font-weight:900;letter-spacing:-.02em;line-height:1.2;color:var(--ink);margin:0;
 }
-html.az-shell p{margin:0;}
-html.az-shell a{color:inherit;}
+html.az-shell :where(p){margin:0;}
+html.az-shell :where(a){color:inherit;}
 html.az-shell ::selection{background:var(--sun);color:var(--ink);}
 html.az-shell .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
 
@@ -135,7 +135,7 @@ html.az-shell .nav .caret{width:13px;height:13px;opacity:.55;}
 html.az-shell .nav .iconbtn{
   width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
   background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;
-  margin-left:6px;transition:.15s var(--ease);padding:0;
+  margin-left:6px;transition:.15s var(--ease);padding:0;flex:none;
 }
 html.az-shell .nav .iconbtn:hover{background:var(--paper-2);border-color:var(--line-2);}
 html.az-shell .nav .iconbtn svg{width:18px;height:18px;}
