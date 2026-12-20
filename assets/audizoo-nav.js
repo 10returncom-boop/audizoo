@@ -289,6 +289,28 @@
     });
   }
 
+  /* ---------- 5. 本機預覽補丁（file:// 不支援無副檔名 pretty URL） ---------- */
+  function fileFallback() {
+    if (location.protocol !== 'file:') return;
+    function fix(href) {
+      if (!href) return href;
+      if (/^(#|https?:|mailto:|tel:|javascript:|data:|\/\/)/i.test(href)) return href;
+      var m = href.match(/^([^?#]*)([\s\S]*)$/);
+      var path = m[1] || '', rest = m[2] || '';
+      if (!path) return href;
+      if (/\/$/.test(path)) return path + 'index.html' + rest;
+      var seg = path.split('/').pop();
+      if (seg.indexOf('.') === -1) return path + '.html' + rest;
+      return href;
+    }
+    var as = document.querySelectorAll('a[href]');
+    for (var i = 0; i < as.length; i++) {
+      var raw = as[i].getAttribute('href');
+      var fixed = fix(raw);
+      if (fixed !== raw) as[i].setAttribute('href', fixed);
+    }
+  }
+
   function init() {
     normalizeBrand();
     buildTopNav();
@@ -298,6 +320,7 @@
     buildSide();
     markActive();
     escClose();
+    fileFallback();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

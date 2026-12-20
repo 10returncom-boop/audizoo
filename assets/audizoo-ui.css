@@ -279,6 +279,29 @@ html.az-shell .btn-primary:hover{background:var(--accent-2);}
 html.az-shell .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-2);}
 html.az-shell .btn-ghost:hover{background:var(--paper-2);}
 
+/* 7b. Hero 兩顆按鈕：皆為橘色漸層（主：深橘紅 / 次：橘黃），層級靠深淺區分 */
+html.az-shell .az-hero-cta .btn{
+  border:0;padding:16px 26px;letter-spacing:.01em;
+  box-shadow:0 6px 16px -8px rgba(232,72,28,.55), inset 0 1px 0 rgba(255,255,255,.28);
+}
+html.az-shell .az-hero-cta .btn-primary{
+  background:linear-gradient(180deg,#FF7A1F 0%,#FF5A2B 48%,#E8481C 100%);
+  color:#fff;text-shadow:0 1px 1px rgba(140,40,10,.28);
+}
+html.az-shell .az-hero-cta .btn-primary:hover{
+  background:linear-gradient(180deg,#FF8A33 0%,#FF6535 48%,#F04E1E 100%);
+  box-shadow:0 14px 26px -12px rgba(232,72,28,.62), inset 0 1px 0 rgba(255,255,255,.34);
+}
+html.az-shell .az-hero-cta .btn-ghost{
+  background:linear-gradient(180deg,#FFC24A 0%,#FFA53C 55%,#FF8A2B 100%);
+  color:#20180B;border:0;
+}
+html.az-shell .az-hero-cta .btn-ghost:hover{
+  background:linear-gradient(180deg,#FFCE66 0%,#FFB14F 55%,#FF9838 100%);
+  color:#20180B;
+  box-shadow:0 14px 26px -12px rgba(255,140,40,.6), inset 0 1px 0 rgba(255,255,255,.45);
+}
+
 /* ---------- 8. Hero（滿版主視覺） ---------- */
 html.az-shell .az-hero{position:relative;padding:0;margin:0;}
 html.az-shell .az-hero-media{position:relative;width:100%;background:var(--paper-2);line-height:0;}
