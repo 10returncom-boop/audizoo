@@ -63,7 +63,19 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
 .modal.show{display:flex}
 .modal .box{background:var(--panel);border-radius:var(--radius);padding:20px;max-width:90vw;max-height:85vh;overflow-y:auto;min-width:300px}
 @media(max-width:768px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static}}
-</style>
+/* 手機：分類改成橫向 chips（az-acc-m1） */
+@media(max-width:768px){
+  .layout{flex-direction:column}
+  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
+    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
+  .sidebar::-webkit-scrollbar{display:none}
+  .sidebar h3{display:none}
+  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
+  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
+  .main{padding:14px 12px!important}
+  html.az-shell .card.acc.open{grid-column:auto}
+  html.az-shell .stats{gap:8px}
+}</style>
 
 <script type="application/ld+json">
 {
@@ -97,10 +109,34 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
 /* audizoo hero title as button + readable text */
 .header h1{display:inline-block;background:#B6DCF6;color:#111!important;-webkit-text-fill-color:#111!important;-webkit-background-clip:initial!important;background-clip:initial!important;background-image:none!important;font-family:inherit;padding:.5em 1.1em;border-radius:999px;border:1.5px solid rgba(0,0,0,.12);box-shadow:0 6px 18px rgba(0,0,0,.2);padding:.35em .9em}
 .header .sub{color:#1a1a2e;background:rgba(255,255,255,.85);display:inline-block;padding:.3em .9em;border-radius:10px;opacity:1}
-</style>
+/* 手機：分類改成橫向 chips（az-acc-m1） */
+@media(max-width:768px){
+  .layout{flex-direction:column}
+  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
+    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
+  .sidebar::-webkit-scrollbar{display:none}
+  .sidebar h3{display:none}
+  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
+  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
+  .main{padding:14px 12px!important}
+  html.az-shell .card.acc.open{grid-column:auto}
+  html.az-shell .stats{gap:8px}
+}</style>
 <style>
 @media(max-width:760px){.header,.hero{background-image:none!important}}
-</style>
+/* 手機：分類改成橫向 chips（az-acc-m1） */
+@media(max-width:768px){
+  .layout{flex-direction:column}
+  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
+    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
+  .sidebar::-webkit-scrollbar{display:none}
+  .sidebar h3{display:none}
+  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
+  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
+  .main{padding:14px 12px!important}
+  html.az-shell .card.acc.open{grid-column:auto}
+  html.az-shell .stats{gap:8px}
+}</style>
 <meta property="og:title" content="音樂就是數學：把音符拆成幾何與比例｜audizoo 音樂動物園">
 <meta property="og:description" content="音階是頻率比例，和聲是整數比，節奏是分數。用互動實驗把樂理畫成圖形，看得見數字怎麼變成聲音。">
 <meta property="og:image" content="https://audizoo.com/assets/og/og-math.png">
@@ -131,7 +167,65 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
 .header{position:static !important}
 .sidebar{position:sticky!important;top:72px!important;height:calc(100vh - 72px)!important;max-height:none!important}
 .layout{align-items:flex-start}
-@media(max-width:768px){.sidebar{position:static!important;height:auto!important;top:auto!important;width:100%!important}}</style>
+@media(max-width:768px){.sidebar{position:static!important;height:auto!important;top:auto!important;width:100%!important}}
+/* ===== 卡片：漸層立體 + accordion（az-acc-2，需壓過 html.az-shell .card） ===== */
+html.az-shell .grid{gap:16px}
+html.az-shell .card.acc{
+  padding:0;overflow:hidden;border-radius:18px;border:1px solid #E3DAFB;
+  background-image:linear-gradient(172deg,#E8DFFF 0%,#F5F0FF 44%,#FFFFFF 90%,#FFFFFF 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(30,27,75,.05),0 10px 22px -18px rgba(76,29,149,.4),0 26px 50px -44px rgba(76,29,149,.55);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+html.az-shell .card.acc:hover{
+  transform:translateY(-4px);border-color:#C3B5F6;
+  box-shadow:inset 0 1px 0 #fff,0 2px 4px rgba(30,27,75,.06),0 16px 30px -20px rgba(76,29,149,.5),0 40px 70px -50px rgba(76,29,149,.6);
+}
+html.az-shell .card.acc.open{
+  grid-column:1/-1;transform:none;border-color:#B2A2F0;
+  background-image:linear-gradient(172deg,#E2D5FF 0%,#F2EBFF 36%,#FFFFFF 84%,#FFFFFF 100%);
+  box-shadow:inset 0 1px 0 #fff,0 2px 6px rgba(30,27,75,.06),0 18px 36px -24px rgba(76,29,149,.5),0 50px 80px -60px rgba(76,29,149,.55);
+}
+html.az-shell .card.acc .acc-h{display:flex;align-items:center;gap:12px;width:100%;padding:16px;background:none;border:0;border-radius:0;margin:0;cursor:pointer;text-align:left;font-family:inherit;color:inherit}
+html.az-shell .card.acc.open .acc-h{padding-bottom:12px;border-bottom:1px solid #E8E2FB;background:none}
+html.az-shell .card.acc .acc-h .num{flex:none;width:26px;height:26px;border-radius:50%;background-image:linear-gradient(180deg,#7C6CF0,#5B4BE0);border:0;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;box-shadow:0 4px 10px -5px rgba(91,75,224,.85)}
+html.az-shell .acc-t{flex:1;min-width:0;display:block}
+html.az-shell .acc-n{display:block;font-size:15px;font-weight:800;color:#1e1b4b;line-height:1.35;letter-spacing:0}
+html.az-shell .acc-s{display:block;font-size:12px;font-weight:400;color:#6b7280;margin-top:3px;line-height:1.5}
+html.az-shell .acc-cv{flex:none;width:20px;height:20px;color:#8b83b8;transition:transform .22s ease,color .2s}
+html.az-shell .card.acc.open .acc-cv{transform:rotate(180deg);color:#5B4BE0}
+html.az-shell .acc-b{display:none;padding:14px 16px 16px;margin:0}
+html.az-shell .card.acc.open .acc-b{display:block;animation:accIn .24s ease both}
+@keyframes accIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+html.az-shell .acc-x{background-image:linear-gradient(135deg,#F5F1FF,#FBFAFF);border-left:3px solid #6C5CE7;border-radius:0 12px 12px 0;padding:12px 15px;margin:0 0 16px}
+html.az-shell .card .acc-x b,html.az-shell .acc-u>b{display:block;font-size:11.5px;font-weight:800;letter-spacing:.14em;color:#6C5CE7;margin:0 0 6px}
+html.az-shell .card .acc-x p{font-size:13.5px;line-height:1.9;color:#3f3a6b;margin:0;max-width:76ch}
+html.az-shell .acc-u>b{color:#9b93c4}
+html.az-shell .acc-u .row{margin:8px 0 0}
+html.az-shell .acc-b>*:last-child{margin-bottom:0}
+html.az-shell [data-theme="dark"] .card.acc,body[data-theme="dark"] .card.acc{
+  background-image:linear-gradient(158deg,#241F4A 0%,#1D1940 40%,#171432 80%,#151230 100%);border-color:#3A3370;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 10px 22px -16px rgba(0,0,0,.65),0 26px 50px -40px rgba(0,0,0,.75)}
+body[data-theme="dark"] .card.acc.open{background-image:linear-gradient(158deg,#2A2454 0%,#1E1A40 60%,#191634 100%);border-color:#4B3F9E}
+body[data-theme="dark"] .card.acc.open .acc-h{border-bottom-color:#332C60}
+body[data-theme="dark"] .acc-n{color:#E0E7FF}
+body[data-theme="dark"] .acc-s{color:#A5A9C9}
+body[data-theme="dark"] .acc-x{background-image:linear-gradient(135deg,#262050,#1E1A42);border-left-color:#818CF8}
+body[data-theme="dark"] .card .acc-x p{color:#C9CDF0}
+body[data-theme="dark"] .card .acc-x b,body[data-theme="dark"] .acc-u>b{color:#A9B2F5}
+@media(max-width:900px){html.az-shell .card.acc.open{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html.az-shell .card.acc,html.az-shell .card.acc:hover{transform:none}html.az-shell .card.acc.open .acc-b{animation:none}}/* 手機：分類改成橫向 chips（az-acc-m1） */
+@media(max-width:768px){
+  .layout{flex-direction:column}
+  .sidebar{width:100%;display:flex;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;
+    padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);position:static!important;height:auto!important;top:auto!important;max-height:none!important;scrollbar-width:none}
+  .sidebar::-webkit-scrollbar{display:none}
+  .sidebar h3{display:none}
+  .sidebar a{flex:none;white-space:nowrap;padding:8px 14px;border:1px solid var(--border);border-radius:999px;font-size:12.5px;background:var(--panel)}
+  .sidebar a.active{background:linear-gradient(180deg,#7C6CF0,#5B4BE0);color:#fff;border-color:transparent}
+  .main{padding:14px 12px!important}
+  html.az-shell .card.acc.open{grid-column:auto}
+  html.az-shell .stats{gap:8px}
+}</style>
 </head>
 <body data-theme="light" data-base="../">
 <div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
@@ -297,9 +391,98 @@ const TOOLS=[
 
 /* ========== 渲染 ========== */
 const grid=document.getElementById('grid');
+const EXPL={
+'頻率滑桿':'頻率就是聲音每秒震動幾次，數字越大聽起來越尖。把滑桿從左慢慢推到右，會經過低頻的嗡嗡聲、中頻的人聲區，最後變成刺耳的高頻；停在舒服的位置記住那個數字，之後做音樂就有座標。',
+'音符→頻率':'選一個音名，工具直接算出它每秒震動幾次。A4 是 440 Hz，往上一個八度乘 2、往下除 2，所以整座鋼琴八十八個鍵，其實只是同一條乘二除二的規律。',
+'十二平均律表':'把一個八度切成 12 格相等的半音，每一格都乘上同一個數字（大約 1.0595）。按下去聽完 12 個音，你就聽完了現代鋼琴調音的全部邏輯。',
+'五度圈':'從 C 出發每次往上跳五度，繞 12 次會回到原點。這張表是和弦行進與轉調的地圖：往右越亮、往左越暗，隔幾格就代表兩個調關係多遠。',
+'音程計算':'輸入兩個頻率，工具會算出比值與音分。比值 2:1 是八度、3:2 是五度；音分把一個八度切成 1200 份，讓你看到五聲音階和平均律之間那幾個「差一點點」。',
+'頻率比聽覺':'按 2:1、3:2、4:3 三組比例，聽同一組音在不同倍數下的感覺。整數比越小聽起來越乾淨融合，比例越複雜就越毛躁，這就是協和與不協和的來源。',
+'鋼琴鍵盤':'點白鍵彈出 C 大調的七個音。先用耳朵記住 Do Re Mi Fa Sol La Si 之間的距離，之後看任何樂譜，都只是在認這七個位置換到哪裡。',
+'大調小調音階':'同一個起音，把第三、六、七個音降半音，大調就變小調。兩邊切著聽，你會發現差別只有三個音，情緒卻從明亮轉成憂鬱。',
+'泛音列':'一個音不只是一個頻率，而是基頻加上整數倍的泛音疊起來。長條圖越高的泛音，音色就越亮，這也是鋼琴和小提琴彈同一個音、你還是分得出來的原因。',
+'拍頻示範':'兩個很接近的頻率同時響，會出現「嗡…嗡…」的起伏，那就是拍頻。差距越大起伏越快，調音師就是靠聽這個起伏，把兩根弦調到完全貼齊。',
+'絕對音準測驗':'隨機播一個音，你選出它的音名。多數人一開始都猜不中，但練的其實是「記住 A4 的感覺」而不是天賦；一天十次，兩週就有感。',
+'波形合成器':'正弦、三角、方波、鋸齒四種波形，差別在泛音多寡。正弦最純、鋸齒最亮，切著聽，你就會把「音色」這件事從形容詞變成看得見的形狀。',
+'BPM 計算器':'跟著心裡的拍子按四下，工具算出每分鐘幾拍。BPM 不是樂理名詞，是速度：60 是一秒一下，120 大約是散步的速度，也是流行歌最常見的底。',
+'節奏型生成器':'隨機給一組 4/4 鼓點。先照著打一遍，再自己改一格，聽聽感覺怎麼變；節奏創作九成時間都在做這個動作。',
+'拍號計算':'4/4、3/4、6/8、7/8 的差別是「一小節幾拍、用哪種音符當一拍」。切換著聽，3/4 會讓身體想轉圈，7/8 會讓人有點站不穩。',
+'斐波那契節奏':'用 1、1、2、3、5、8 的拍數排節奏，等於把數學序列直接變成時間長度。聽起來有種自然的不規則感，前衛爵士和電子樂很愛用。',
+'黃金比例節拍':'兩組節拍用 1.618 的速度比同時播放，它們永遠不會整齊對上，卻一直靠近。像兩個齒輪在慢慢咬合，也像自然界裡花葉的生長節奏。',
+'打點練習':'跟著節拍器點螢幕，工具會告訴你有沒有打在點上。穩定比快重要：先在 80 BPM 打準，再談往上加數字。',
+'節奏輪盤':'轉一次抽一種節奏型，直接照著打。沒有靈感的時候，讓規則替你決定第一小節，比盯著空白格子有效率得多。',
+'鼓機 4x16':'16 格代表一小節，點亮就是打一下。大鼓放第 1、3 拍，小鼓放第 2、4 拍，先做出最穩的底，再往上疊 hi-hat。',
+'速度漸快漸慢':'同一個節奏，速度慢慢推快或放慢。這是現場演奏最容易出錯的地方，練的是「速度在變、拍子還穩不穩」。',
+'對拍練習':'60 與 120 BPM 同時響，聽它們怎麼對齊。兩倍速是最乾淨的關係，也是所有電子舞曲可以無縫接軌的原因。',
+'音符時值':'全音符、二分、四分、八分、十六分，差別就是一直切一半。按下去聽長度，你就會懂為什麼樂譜上的符尾越多、音越短。',
+'小節時長計算':'輸入 BPM 和小節數，算出這段音樂實際幾秒。做影片配樂最實用：畫面只有 30 秒，就知道該寫幾小節而不是憑感覺。',
+'和弦生成器':'選一個根音，加上三度、五度就變成三和弦。先聽大面積的「亮」和「暗」，再去管它叫什麼名字，耳朵比記憶快很多。',
+'I-V-vi-IV 進行':'四個和弦繞一圈，是流行歌最常見的骨架。按下去聽，你會發現腦中自動冒出旋律，那就是這個進行留給主唱的空間。',
+'五度圈轉調':'把整段和弦平移到另一個調，旋律照唱也不會走音。移調練的是相對音感：記住的是音跟音之間的距離，不是絕對位置。',
+'純律 vs 平均律':'同一組和弦，用純律算和用平均律算，差了幾音分。單聽幾乎一樣，疊起來純律乾淨得多，這就是絃樂團會偷偷微調音準的原因。',
+'諧波長條圖':'把一個音拆成它的泛音強度。每個樂器都有自己的指紋，長條圖一換，音色就跟著換。',
+'不諧和指標':'兩個音距離越近、比例越不整數，聽起來越刺耳。這個指標讓「難聽」變成可以算的數字，配和弦時很好用。',
+'泛音疊加':'自己決定每個泛音的音量，組出一個新音色。這是合成器的核心動作：不是在找音，而是在組音。',
+'和弦色彩標記':'C、Cmaj7、C7、Cm7 的差別常常只在一個音。看懂符號，等於可以沒有樂器也能讀出一整首曲子的和聲。',
+'卡農進行':'帕海貝爾卡農那串和弦，三百年來被用了上千次。聽完你會發現它耐聽的原因：低音一直在往下走，永遠有往前的力量。',
+'藍調音符':'藍調音階多了幾個「不太準」的音。那些音在平均律裡沒有名字，卻正是藍調的味道所在。',
+'二度五度循環':'ii-V-I 是爵士最常走的三步，有一種「先離開、再回家」的張力。聽熟之後，你就能預測下一秒和弦會去哪。',
+'和弦反轉':'同一組和弦，把最低音換成三音或五音。音一樣、感覺不一樣：轉位讓低音線更平滑，是編曲時最關鍵的小動作。',
+'即時波形':'把正弦波畫成一條線。看得見之後，你就會懂頻率是「每秒幾次」、振幅是「多大聲」。',
+'李薩如圖形':'兩個不同頻率的波，一個管左右、一個管上下，畫出來的圖形就是它們的比值。3:2 會畫出漂亮的花，數學課本裡叫利薩茹曲線。',
+'駐波模態':'一條弦震動時，會固定出現幾個不動的節點。泛音不是想像出來的，是繩子真的這樣在抖。',
+'圓周率音符':'把 π 的數字 3.14159…直接當音高來彈。聽起來意外地順，因為數字分布和音階分布有一點像。',
+'黃金螺旋':'1.618 倍的螺旋，一層一層疊出來。音樂裡也常見：小節數、樂句長度、甚至曲子高潮出現的位置。',
+'傅立葉疊波':'很多個正弦波疊起來，會慢慢變成方波。這是傅立葉的直覺版：任何聲音都能拆成一堆正弦波。',
+'音符雨':'音符從上往下掉，時間變成空間。這是最常見的節奏遊戲介面，也正好是把音樂看得見的方式。',
+'頻率→顏色':'把 200 到 800 Hz 對應到色相。聲音和光是同一種波，只是頻率差了好幾個零。',
+'示波器模式':'把播放中的聲音即時畫成波形。說話、拍手、唱歌的形狀完全不同，看得出來就聽得出來。',
+'粒子舞動':'聲音越大，粒子越活躍。這是把音量轉成視覺最直接的做法，做音樂視覺化時的第一個玩具。',
+'樂句形態雲':'把 C G Am F 四個和弦畫成色塊。整首歌的結構，其實就是這幾塊顏色在排列。',
+'對數頻譜軸':'頻率改用對數排列，低頻才不會全部擠在左邊。人耳原本就是這樣聽的：等比，不是等距。',
+'Simon 記憶遊戲':'聽一段旋律，然後照順序按回去，每次多一個音。測的是短期音樂記憶，和耳朵好不好無關，練幾次就會明顯變長。',
+'音高辨識挑戰':'聽兩個音，判斷誰高誰低。這是所有音樂訓練的起點，判斷越準，之後學任何樂器都越快。',
+'節奏複聽':'聽一小節節奏，照著打一遍。抓的是時間感，比抓音高更接近我們平常聽音樂的方式。',
+'樂理測驗':'十題選擇，涵蓋音程、和弦、拍號。錯的那幾題，就是你要回去補的那一頁。',
+'打譜器':'點音符，工具幫你排出簡譜還能播放。從「聽到的」變成「寫下來的」，這一步是創作的分水嶺。',
+'樂器分類':'體鳴、膜鳴、弦鳴、氣鳴、電鳴五類。分類不是背名字，是理解聲音怎麼被製造出來。',
+'音樂家時間軸':'從巴哈到披頭四，把作曲家放回他們的年代。風格不是突然出現的，每一個都是對前一個世代的反應。',
+'數學聽覺':'同一個音，用 sin 播和用方波播。方波就是無限多個 sin 疊出來的，這句話用聽的比用證明的快。',
+'分享卡生成':'把你最愛的和弦變成一張圖，可以直接傳給朋友。做完的成品，也是練習把想法講清楚的開始。',
+'每日一題':'一天一題，依日期出題，同一天打開都是同一題。音樂和運動一樣，天天碰一點，比週末狂練有效。',
+'練習紀錄':'記錄你練了幾次，存在瀏覽器裡。看到數字往上加，比任何激勵的話都有效。',
+'進階設定':'音量、波形、主題都在這裡調。先把環境弄舒服，才會有耐心繼續玩下去。'
+};
+
 function render(){
-  grid.innerHTML=TOOLS.map((t,i)=>`<div class="card" data-cat="${t.cat}"><h4><span class="num">${i+1}</span>${t.name}</h4><div class="desc">${t.d}</div><div class="row">${t.html}</div></div>`).join('');
+  grid.innerHTML=TOOLS.map((t,i)=>`<article class="card acc" data-cat="${t.cat}">
+  <button class="acc-h" type="button" aria-expanded="false">
+    <span class="num">${i+1}</span>
+    <span class="acc-t"><span class="acc-n">${t.name}</span><span class="acc-s">${t.d}</span></span>
+    <svg class="acc-cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </button>
+  <div class="acc-b">
+    <div class="acc-x"><b>說明</b><p>${EXPL[t.name]||t.d}</p></div>
+    <div class="acc-u"><b>動手玩</b><div class="row">${t.html}</div></div>
+  </div>
+</article>`).join('');
   bindAll();
+  var hm=/^#t(\d+)$/.exec(location.hash);
+  if(hm){var hc=grid.querySelectorAll('.card.acc')[+hm[1]-1];if(hc){hc.classList.add('open');var hh=hc.querySelector('.acc-h');if(hh)hh.setAttribute('aria-expanded','true');}setTimeout(function(){if(hc)hc.scrollIntoView({block:'start'});},60);}  grid.querySelectorAll('.acc-h').forEach(h=>{
+    h.addEventListener('click',()=>{
+      const card=h.closest('.card');
+      const wasOpen=card.classList.contains('open');
+      grid.querySelectorAll('.card.acc.open').forEach(c=>{
+        c.classList.remove('open');
+        const hb=c.querySelector('.acc-h'); if(hb) hb.setAttribute('aria-expanded','false');
+      });
+      if(!wasOpen){
+        card.classList.add('open');
+        h.setAttribute('aria-expanded','true');
+        if(window.innerWidth<900){ setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),120); }
+      }
+    });
+  });
 }
 function filterCat(c,el){
   document.querySelectorAll('.sidebar a').forEach(a=>a.classList.remove('active'));
@@ -307,7 +490,7 @@ function filterCat(c,el){
   document.querySelectorAll('.card').forEach(card=>card.style.display=(c==='all'||card.dataset.cat===c)?'':'none');
   document.getElementById('stCat').textContent=c;
 }
-function randTool(){const i=Math.floor(Math.random()*TOOLS.length);document.querySelectorAll('.card')[i].scrollIntoView({behavior:'smooth',block:'center'});document.querySelectorAll('.card')[i].style.outline='3px solid var(--accent)';setTimeout(()=>document.querySelectorAll('.card')[i].style.outline='',1500);toast('🎲 '+TOOLS[i].name)}
+function randTool(){const i=Math.floor(Math.random()*TOOLS.length);const c=document.querySelectorAll('.card')[i];if(!c)return;const h=c.querySelector('.acc-h');if(h)h.click();c.scrollIntoView({behavior:'smooth',block:'start'});c.style.outline='3px solid var(--accent)';setTimeout(()=>c.style.outline='',1500);toast('🎲 '+TOOLS[i].name)}
 function toggleTheme(){const b=document.body;b.dataset.theme=b.dataset.theme==='dark'?'light':'dark';toast('主題：'+b.dataset.theme)}
 function showHelp(){document.getElementById('helpModal').classList.add('show')}
 
