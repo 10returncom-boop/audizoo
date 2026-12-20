@@ -75,7 +75,14 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
   .main{padding:14px 12px!important}
   html.az-shell .card.acc.open{grid-column:auto}
   html.az-shell .stats{gap:8px}
-}</style>
+}/* 4x16 鼓機網格（az-seq-1） */
+html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
+html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
+html.az-shell .seqg .st:hover{border-color:var(--primary)}
+html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
+html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
+html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
 
 <script type="application/ld+json">
 {
@@ -121,7 +128,14 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
   .main{padding:14px 12px!important}
   html.az-shell .card.acc.open{grid-column:auto}
   html.az-shell .stats{gap:8px}
-}</style>
+}/* 4x16 鼓機網格（az-seq-1） */
+html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
+html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
+html.az-shell .seqg .st:hover{border-color:var(--primary)}
+html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
+html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
+html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
 <style>
 @media(max-width:760px){.header,.hero{background-image:none!important}}
 /* 手機：分類改成橫向 chips（az-acc-m1） */
@@ -136,7 +150,14 @@ body{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;backgro
   .main{padding:14px 12px!important}
   html.az-shell .card.acc.open{grid-column:auto}
   html.az-shell .stats{gap:8px}
-}</style>
+}/* 4x16 鼓機網格（az-seq-1） */
+html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
+html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
+html.az-shell .seqg .st:hover{border-color:var(--primary)}
+html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
+html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
+html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
 <meta property="og:title" content="音樂就是數學：把音符拆成幾何與比例｜audizoo 音樂動物園">
 <meta property="og:description" content="音階是頻率比例，和聲是整數比，節奏是分數。用互動實驗把樂理畫成圖形，看得見數字怎麼變成聲音。">
 <meta property="og:image" content="https://audizoo.com/assets/og/og-math.png">
@@ -181,7 +202,7 @@ html.az-shell .card.acc:hover{
   box-shadow:inset 0 1px 0 #fff,0 2px 4px rgba(30,27,75,.06),0 16px 30px -20px rgba(76,29,149,.5),0 40px 70px -50px rgba(76,29,149,.6);
 }
 html.az-shell .card.acc.open{
-  grid-column:1/-1;transform:none;border-color:#B2A2F0;
+  grid-column:1/-1;justify-self:center;width:50%;max-width:720px;transform:none;border-color:#B2A2F0;
   background-image:linear-gradient(172deg,#E2D5FF 0%,#F2EBFF 36%,#FFFFFF 84%,#FFFFFF 100%);
   box-shadow:inset 0 1px 0 #fff,0 2px 6px rgba(30,27,75,.06),0 18px 36px -24px rgba(76,29,149,.5),0 50px 80px -60px rgba(76,29,149,.55);
 }
@@ -198,7 +219,7 @@ html.az-shell .card.acc.open .acc-b{display:block;animation:accIn .24s ease both
 @keyframes accIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 html.az-shell .acc-x{background-image:linear-gradient(135deg,#F5F1FF,#FBFAFF);border-left:3px solid #6C5CE7;border-radius:0 12px 12px 0;padding:12px 15px;margin:0 0 16px}
 html.az-shell .card .acc-x b,html.az-shell .acc-u>b{display:block;font-size:11.5px;font-weight:800;letter-spacing:.14em;color:#6C5CE7;margin:0 0 6px}
-html.az-shell .card .acc-x p{font-size:13.5px;line-height:1.9;color:#3f3a6b;margin:0;max-width:76ch}
+html.az-shell .card .acc-x p{font-size:13.5px;line-height:1.9;color:#3f3a6b;margin:0;max-width:none}
 html.az-shell .acc-u>b{color:#9b93c4}
 html.az-shell .acc-u .row{margin:8px 0 0}
 html.az-shell .acc-b>*:last-child{margin-bottom:0}
@@ -212,7 +233,7 @@ body[data-theme="dark"] .acc-s{color:#A5A9C9}
 body[data-theme="dark"] .acc-x{background-image:linear-gradient(135deg,#262050,#1E1A42);border-left-color:#818CF8}
 body[data-theme="dark"] .card .acc-x p{color:#C9CDF0}
 body[data-theme="dark"] .card .acc-x b,body[data-theme="dark"] .acc-u>b{color:#A9B2F5}
-@media(max-width:900px){html.az-shell .card.acc.open{grid-column:auto}}
+@media(max-width:900px){html.az-shell .card.acc.open{grid-column:auto;width:100%;max-width:none;justify-self:stretch}}
 @media(prefers-reduced-motion:reduce){html.az-shell .card.acc,html.az-shell .card.acc:hover{transform:none}html.az-shell .card.acc.open .acc-b{animation:none}}/* 手機：分類改成橫向 chips（az-acc-m1） */
 @media(max-width:768px){
   .layout{flex-direction:column}
@@ -225,7 +246,14 @@ body[data-theme="dark"] .card .acc-x b,body[data-theme="dark"] .acc-u>b{color:#A
   .main{padding:14px 12px!important}
   html.az-shell .card.acc.open{grid-column:auto}
   html.az-shell .stats{gap:8px}
-}</style>
+}/* 4x16 鼓機網格（az-seq-1） */
+html.az-shell .seqg{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:4px;margin:4px 0 2px;flex:1 1 100%;width:100%;min-width:0}
+html.az-shell .seqg .st{height:26px;padding:0;border-radius:6px;border:1px solid var(--border);background:var(--panel2);cursor:pointer;transition:.12s}
+html.az-shell .seqg .st:hover{border-color:var(--primary)}
+html.az-shell .seqg .st.on{background:var(--c);border-color:var(--c);box-shadow:0 3px 8px -4px rgba(30,27,75,.6)}
+html.az-shell .seqg .st.cur{outline:2px solid var(--text);outline-offset:1px}
+html.az-shell .hintline{flex:1 1 100%;width:100%;display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+@media(max-width:520px){html.az-shell .seqg{gap:3px}html.az-shell .seqg .st{height:22px;border-radius:5px}}</style>
 </head>
 <body data-theme="light" data-base="../">
 <div class="topbar"><div class="wrap topbar-in"><a class="brand" href="../"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo 音樂動物園</span></a><nav class="nav" aria-label="主選單"><button class="iconbtn hamb" id="hamb" aria-label="開啟選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></div>
@@ -343,7 +371,7 @@ const TOOLS=[
 {cat:'rhythm',name:'黃金比例節拍',d:'1.618 速比',html:`<div class="out">快:慢 = 1 : 0.618</div><div class="row"><button class="play" onclick="tone(880,0.1);tone(660,0.1);tone(880,0.1);tone(880,0.1);tone(660,0.1)">▶ 試聽</button></div>`},
 {cat:'rhythm',name:'打點練習',d:'點擊螢幕打拍子',html:`<canvas id="tapCv" width="260" height="100" style="cursor:pointer"></canvas><div class="out" id="tapOut">點畫布打拍</div>`},
 {cat:'rhythm',name:'節奏輪盤',d:'旋轉抽型',html:`<div class="out" id="wheelOut">點旋轉</div><div class="row"><button class="play" onclick="spinWheel()">🎡 旋轉</button></div>`},
-{cat:'rhythm',name:'鼓機 4x16',d:'點格子編節奏',html:`<canvas id="seqCv" width="260" height="100"></canvas><div class="row"><button class="play" onclick="playSeq()">▶ 播放</button></div>`},
+{cat:'rhythm',name:'鼓機 4x16',d:'點格子編節奏',html:`<div class="seqg" id="seq20" role="group" aria-label="16 步鼓機，四行分別是大鼓、小鼓、hi-hat、拍手"></div><div class="row"><button class="play" onclick="playSeq()">▶ 播放</button><button onclick="seqClear()">清除</button><span class="hintline">直排＝一小節 16 格，橫排由上而下：大鼓／小鼓／hi-hat／拍手</span></div>`},
 {cat:'rhythm',name:'速度漸快漸慢',d:'漸強/漸弱聽覺',html:`<div class="row"><button class="play" onclick="rampSpeed('accel')">漸快</button><button class="play" onclick="rampSpeed('ritard')">漸慢</button></div>`},
 {cat:'rhythm',name:'對拍練習',d:'60 vs 120 BPM',html:`<div class="row"><button class="play" onclick="metronome(60)">60 BPM</button><button class="play" onclick="metronome(120)">120 BPM</button><button class="play" onclick="metronome(90)">90 BPM</button></div>`},
 {cat:'rhythm',name:'音符時值',d:'全/半/四/八/十六分',html:`<div class="out" id="valOut">全=4拍 半=2拍 四=1拍 八=½拍 十六=¼拍</div><div class="row"><button class="play" onclick="playNoteValues()">▶ 依序聽</button></div>`},
@@ -496,6 +524,7 @@ function showHelp(){document.getElementById('helpModal').classList.add('show')}
 
 /* ========== 工具綁定 ========== */
 function bindAll(){
+  buildSeq();
   // 1 頻率滑桿
   const f1=document.getElementById('f1');if(f1)f1.oninput=()=>document.getElementById('f1v').textContent=f1.value+'Hz';
   // 2 音符選擇
@@ -528,7 +557,60 @@ function genRhythm(){const cv=document.getElementById('rhCv');if(!cv)return;cons
 function playMeter(){const m=document.getElementById('meter').value;const beats=parseInt(m);for(let i=0;i<beats;i++)setTimeout(()=>{tone(i===0?1200:800,0.15,'sine',0.2);document.getElementById('meterOut').textContent='第 '+(i+1)+' 拍 / 共 '+beats+' 拍'},i*400)}
 function playFib(){[1,1,2,3,5,8].forEach((d,i)=>setTimeout(()=>tone(660,0.1,'triangle',0.2),i*200))}
 function spinWheel(){const items=['咚','喀','噠','嘶','嘟'];document.getElementById('wheelOut').textContent='🎡 '+items[Math.floor(Math.random()*items.length)]}
-function playSeq(){const pattern=[1,0,0,1,0,1,0,0,1,0,0,1,0,1,0,1];pattern.forEach((p,i)=>{if(p)setTimeout(()=>tone(440,0.08,'square',0.15),i*120)})}
+var SEQ_ROWS=['大鼓','小鼓','hi-hat','拍手'];
+var SEQ_COL=['#5B4BE0','#EC4899','#10B981','#F59E0B'];
+var seqState=null, seqTimer=null;
+function buildSeq(){
+  var box=document.getElementById('seq20'); if(!box||seqState) return;
+  seqState=[]; var html='';
+  for(var r=0;r<4;r++){
+    seqState.push(new Array(16).fill(0));
+    for(var i=0;i<16;i++){
+      var on=(r===0&&(i===0||i===4||i===8||i===12))||(r===1&&(i===4||i===12))||(r===2&&i%2===0);
+      seqState[r][i]=on?1:0;
+      html+='<button type="button" class="st'+(on?' on':'')+'" data-r="'+r+'" data-i="'+i+'" aria-label="'+SEQ_ROWS[r]+' 第 '+(i+1)+' 格" aria-pressed="'+(on?'true':'false')+'" style="--c:'+SEQ_COL[r]+'"></button>';
+    }
+  }
+  box.innerHTML=html;
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('.st'); if(!b) return;
+    var r=+b.dataset.r, i=+b.dataset.i;
+    seqState[r][i]=seqState[r][i]?0:1;
+    b.classList.toggle('on',!!seqState[r][i]);
+    b.setAttribute('aria-pressed',seqState[r][i]?'true':'false');
+    if(seqState[r][i]) seqHit(r);
+  });
+}
+function seqClear(){
+  var box=document.getElementById('seq20'); if(!box||!seqState) return;
+  seqState.forEach(function(row,r){row.fill(0)});
+  box.querySelectorAll('.st').forEach(function(b){b.classList.remove('on');b.setAttribute('aria-pressed','false')});
+  toast('已清除網格');
+}
+function seqHit(r){
+  if(r===0) tone(80,0.14,'sine',0.35);
+  else if(r===1){ tone(220,0.06,'square',0.16); tone(1400,0.03,'triangle',0.08); }
+  else if(r===2) tone(6200,0.025,'square',0.06);
+  else tone(1100,0.04,'triangle',0.18);
+}
+function playSeq(){
+  if(!seqState) buildSeq();
+  if(!seqState) return;
+  var box=document.getElementById('seq20');
+  if(seqTimer){clearInterval(seqTimer);seqTimer=null;box.querySelectorAll('.st').forEach(function(b){b.classList.remove('cur')});toast('已停止');return;}
+  var step=0, spb=60/120/4*1000;
+  var pattern=seqState.map(function(r){return r.slice()});
+  seqTimer=setInterval(function(){
+    box.querySelectorAll('.st.cur').forEach(function(b){b.classList.remove('cur')});
+    for(var r=0;r<4;r++){
+      if(pattern[r][step]) seqHit(r);
+      var cell=box.querySelector('.st[data-r="'+r+'"][data-i="'+step+'"]');
+      if(cell) cell.classList.add('cur');
+    }
+    step=(step+1)%16;
+  },spb);
+  toast('▶ 播放中（120 BPM，再按一次停止）');
+}
 function rampSpeed(type){for(let i=0;i<10;i++){const gap=type==='accel'?300-i*25:100+i*30;setTimeout(()=>tone(880,0.1,'sine',0.15),i*gap)}}
 function metronome(bpm){const gap=60000/bpm;for(let i=0;i<8;i++)setTimeout(()=>tone(i%4===0?1200:800,0.1,'sine',0.2),i*gap);toast('節拍 '+bpm+' BPM')}
 function playNoteValues(){[1,0.5,0.25,0.125,0.0625].forEach((d,i)=>setTimeout(()=>tone(660,0.4,'triangle',0.2),i*300))}
