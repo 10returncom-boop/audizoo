@@ -153,6 +153,11 @@ h1,h2,h3,.serif{font-family:var(--serif)}
 .ic-a{background:var(--accent-soft);color:var(--accent)}
 .ic-b{background:var(--sage-soft);color:var(--sage)}
 .ic-c{background:var(--mist-soft);color:var(--mist)}
+.way{display:block;text-decoration:none;color:inherit}
+.way .way-go{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:13.5px;font-weight:600;color:var(--accent)}
+.way .way-go svg{width:15px;height:15px;transition:transform .25s var(--ease)}
+.way:hover .way-go svg{transform:translateX(4px)}
+.way:hover{box-shadow:0 14px 34px rgba(46,42,37,.12)}
 
 /* ---------- 五站旅程 ---------- */
 .journey{position:relative}
@@ -299,18 +304,21 @@ footer{background:var(--bg-soft);border-top:1px solid var(--line);margin-top:72p
   <h1 class="h2">三種方式，重新打開音樂</h1>
   <p class="h2-sub">不講樂理、不求天分，從你最有感覺的入口開始：動手玩、眼睛看、耳朵找。</p>
   <div class="way-grid">
-    <div class="way rv"><span class="num-stamp">01</span>
+    <a class="way rv" href="MusicGames20/"><span class="num-stamp">01</span>
       <div class="ic ic-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 0 20"/><path d="M12 2v20"/><circle cx="12" cy="8" r="2"/><circle cx="12" cy="16" r="2"/></svg></div>
       <h3>動手玩</h3><p>從節奏遊戲、指法矯正到遠距合奏，把音樂變成可以敲、可以點、可以合奏的互動現場。</p>
-    </div>
-    <div class="way rv"><span class="num-stamp">02</span>
+      <span class="way-go">去音樂遊戲場玩節奏<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="way rv" href="MusicMath/"><span class="num-stamp">02</span>
       <div class="ic ic-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M2 12a10 10 0 0 1 18-6M22 12a10 10 0 0 1-18 6"/></svg></div>
       <h3>眼睛看</h3><p>和聲視覺化、聲波插畫與古老樂譜翻譯，把抽象的音符變成看得見的形狀與顏色。</p>
-    </div>
-    <div class="way rv"><span class="num-stamp">03</span>
+      <span class="way-go">去音樂就是數學看圖形<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="way rv" href="ComposerId/"><span class="num-stamp">03</span>
       <div class="ic ic-c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-4 4 4 5-7 5 4"/><path d="M3 5h18"/><path d="M3 21h18"/></svg></div>
       <h3>耳朵找</h3><p>用音訊特徵辨識作曲家、AI 配樂與音效製作，聽一段聲音，找到它的來源與故事。</p>
-    </div>
+      <span class="way-go">去用音訊找音樂家<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
   </div>
 </section>
 <footer><div class="foot-in"><div class="foot-top"><div class="foot-brand"><a class="brand" href="./"><span class="logo" style="background:var(--accent-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"><path d="M8 17V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="14" r="2"/></svg></span><span>audizoo<small>聲音動物園</small></span></a><p>把音樂拆成可以玩、可以看、可以找的方式，收齊 28 座互動網站，串成一條完整的音樂旅程。</p></div><div class="foot-drop"><button class="fd-btn" id="fdBtn" aria-label="網站地圖">網站地圖<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="fd-menu" id="fdMenu"><div class="fd-col"><h5>探索</h5><a href="./">首頁</a><a href="audizoo_ways">怎麼玩</a><a href="audizoo_journey">五站旅程</a></div><div class="fd-col"><h5>認識</h5><a href="audizoo_sites">全部音樂站</a><a href="audizoo_about">關於</a><a href="blog/">BLOG 專欄</a><a href="audizoo_contact">聯絡</a></div><div class="fd-col"><h5>旗艦站</h5><a href="zeng-hou-yi-bells/">曾侯乙編鐘</a><a href="EccentricMusicians/">音樂家都很怪</a><a href="MusicMath/">音樂就是數學</a><a href="MusicGames20/">音樂遊戲場</a><a href="ComposerId/">用音訊找音樂家</a></div></div></div></div><div class="foot-bottom"><div class="credit">規劃 | 設計 | 開發 | 整合行銷 : 舒安境工作室 Line: 331.today Tel: 0968-222201 <a href="mailto:10return.com@gmail.com">10return.com@gmail.com</a></div><div style="color:var(--mute)">© <span id="year"></span> audizoo 聲音動物園</div></div></div></footer>
